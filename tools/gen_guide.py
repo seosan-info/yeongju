@@ -270,6 +270,7 @@ G_LABEL = OrderedDict(
         ("fit_golf", "골프·스크린골프"),
         ("fit_martial", "태권도·무예"),
         ("fit_billiard", "당구장"),
+        ("fit_ball", "구기·풋살·클라이밍"),
         ("park_play", "근린공원·놀이터"),
         ("park_kids", "키즈카페·실내놀이터"),
         ("park_season", "계절 운영"),
@@ -307,17 +308,20 @@ def routes_json_sections(rj) -> list:
     rows = []
     for r in rs:
         cs = [c for c in (r.get("cs") or []) if isinstance(c, dict)]
-        f0 = cs[0].get("f") if cs else r.get("from")
-        t0 = cs[0].get("t") if cs else r.get("to")
         nst = sum(len(c.get("stops") or []) for c in cs)
-        rows.append([r.get("no"), r.get("type"), r.get("first") if r.get("first") else f0,
-                     r.get("last") if r.get("last") else t0, nst])
+        # 값이 들어 있는 열은 첫차·막차 시각이다. 원자료에 시각이 없는 노선은
+        # 방면명을 대신 넣어 열을 어긋나게 하지 않고 '—' 로 둔다.
+        rows.append([r.get("no"), r.get("type"), r.get("first") or "—",
+                     r.get("last") or "—", nst])
     note = "노선 " + fmt(len(rs)) + "개와 정류장 " + fmt(sum(x[4] for x in rows)) + "곳입니다."
+    miss = sum(1 for x in rows if x[2] == "—" or x[3] == "—")
+    if miss:
+        note += f" 첫차·막차 시각이 원자료에 없는 노선 {fmt(miss)}개는 — 로 표시했습니다."
     if rj.get("updated"):
         note += f" 자료 기준 {rj['updated']}."
     if rj.get("source"):
         note += f" 출처: {rj['source']}."
-    head = ["노선", "종류", "기점", "종점", "정류장"]
+    head = ["노선", "종류", "첫차", "막차", "정류장"]
     html = _table(head, rows)
     # 노선별 정류장 순서
     det = ['<h3>노선별 정류장 순서</h3>']
@@ -1751,17 +1755,22 @@ def _routes_sections(bus):
         lst = [x for x in routes if isinstance(x, dict)]
         if lst:
             rows = []
+            miss = 0
             for r in lst:
                 dirs = r.get("dirs")
                 dir_txt = " / ".join(str(d) for d in dirs) if isinstance(dirs, list) else (dirs or "")
                 first, last = r.get("first"), r.get("last")
+                if not first and not last:
+                    miss += 1
                 if first and last and first != last:
                     span = f'<span class="nw">{esc(first)}~{esc(last)}</span>'
                 else:
-                    span = f'<span class="nw">{esc(first or last or "")}</span>'
+                    span = f'<span class="nw">{esc(first or last or "—")}</span>'
                 rows.append([f'<span class="nw">{esc(r.get("no"))}</span>', esc(dir_txt), span])
             kinds = {r.get("tp") for r in lst if r.get("tp")}
             note = "첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다."
+            if miss:
+                note += f" 첫차·막차 시각이 원자료에 없는 노선 {fmt(miss)}개는 — 로 표시했습니다."
             if len(kinds) == 1:
                 note = f"전 노선 {next(iter(kinds))}입니다. " + note
             secs.append((f"시내버스 노선 {fmt(len(lst))}개", note,
