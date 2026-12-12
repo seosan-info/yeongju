@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영주 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 영주 생활정보</title>
+<meta name="description" content="영주 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/yeongju/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="영주 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 영주 생활정보">
+<meta property="og:description" content="영주 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/yeongju/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.nw{white-space:nowrap;overflow-wrap:normal}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "영주 생활정보", "item": "https://seosan-info.github.io/yeongju/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/yeongju/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/yeongju/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 영주 생활정보 열기</a>
+<p class="site">영주 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>영주 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">영주에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 99개</h2>
+<p class="note">전 노선 시내버스입니다. 첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>운행 방면</th><th>운행 시각</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">1</span></td><td class="cell">1 한국폴리텍대학 → 한국폴리텍대학</td><td class="cell"><span class="nw">06:30~21:25</span></td></tr>
+<tr><td class="cell"><span class="nw">2</span></td><td class="cell">2 한국폴리텍대학 → 한국폴리텍대학</td><td class="cell"><span class="nw">07:40~17:30</span></td></tr>
+<tr><td class="cell"><span class="nw">2-1</span></td><td class="cell">2-1 한국폴리텍대학 → 한국폴리텍대학</td><td class="cell"><span class="nw">07:30~19:00</span></td></tr>
+<tr><td class="cell"><span class="nw">3</span></td><td class="cell">3 한국폴리텍대학 → 한국폴리텍대학</td><td class="cell"><span class="nw">06:30~21:00</span></td></tr>
+<tr><td class="cell"><span class="nw">5</span></td><td class="cell">5 반구 → 반구 / 5 영주여객 → 한국폴리텍대학</td><td class="cell"><span class="nw">06:20~19:55</span></td></tr>
+<tr><td class="cell"><span class="nw">5-1</span></td><td class="cell">5-1 청구아파트앞 → 반구</td><td class="cell"><span class="nw">07:00~07:20</span></td></tr>
+<tr><td class="cell"><span class="nw">8</span></td><td class="cell">8 한국폴리텍대학 → 한국폴리텍대학</td><td class="cell"><span class="nw">06:35~21:25</span></td></tr>
+<tr><td class="cell"><span class="nw">8-1</span></td><td class="cell">8-1 한국폴리텍대학 → 한국폴리텍대학</td><td class="cell"><span class="nw">06:35~21:40</span></td></tr>
+<tr><td class="cell"><span class="nw">10</span></td><td class="cell">10 영주여객 → 여륵2리.탑골 / 10 두전1리 → 영주여객차고지</td><td class="cell"><span class="nw">06:30~10:50</span></td></tr>
+<tr><td class="cell"><span class="nw">20</span></td><td class="cell">20 영주여객 → 멱실 / 20 멱실 → 영주여객차고지</td><td class="cell"><span class="nw">06:20~06:40</span></td></tr>
+<tr><td class="cell"><span class="nw">20-1</span></td><td class="cell">20-1 영주여객 → 미림</td><td class="cell"><span class="nw">06:30~06:50</span></td></tr>
+<tr><td class="cell"><span class="nw">20-2</span></td><td class="cell">20-2 영주여객 → 용혈2리</td><td class="cell"><span class="nw">12:30~13:20</span></td></tr>
+<tr><td class="cell"><span class="nw">20-3</span></td><td class="cell">20-3 영주여객 → 용혈2리</td><td class="cell"><span class="nw">18:00~18:40</span></td></tr>
+<tr><td class="cell"><span class="nw">21</span></td><td class="cell">21 영주여객 → 감천 / 21 영주여객 → 소룡2리 / 21 소룡2리 → 영주여객차고지 / 21 감천 → 영주여객차고지</td><td class="cell"><span class="nw">12:50~18:00</span></td></tr>
+<tr><td class="cell"><span class="nw">21-1</span></td><td class="cell">21-1 영주여객 → 성곡리 / 21-1 성곡리 → 영주여객차고지</td><td class="cell"><span class="nw">06:30~16:55</span></td></tr>
+<tr><td class="cell"><span class="nw">21-2</span></td><td class="cell">21-2 영주여객 → 성곡리 / 21-2 성곡리 → 영주여객차고지</td><td class="cell"><span class="nw">08:20~08:55</span></td></tr>
+<tr><td class="cell"><span class="nw">21-3</span></td><td class="cell">21-3 영주여객 → 성곡리 / 21-3 성곡리 → 영주여객차고지</td><td class="cell"><span class="nw">13:30~14:05</span></td></tr>
+<tr><td class="cell"><span class="nw">21-4</span></td><td class="cell">21-4 영주여객 → 성곡리 / 21-4 성곡리 → 영주여객차고지</td><td class="cell"><span class="nw">18:40~19:10</span></td></tr>
+<tr><td class="cell"><span class="nw">21-6</span></td><td class="cell">21-6 영주여객 → 감천</td><td class="cell"><span class="nw">12:50</span></td></tr>
+<tr><td class="cell"><span class="nw">22</span></td><td class="cell">22 영주여객 → 동양대학교 / 22 동양대학교 → 영주여객차고지</td><td class="cell"><span class="nw">06:05~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">23</span></td><td class="cell">23 영주여객 → 하촌3리 / 23 하촌3리 → 영주여객차고지</td><td class="cell"><span class="nw">06:40~19:30</span></td></tr>
+<tr><td class="cell"><span class="nw">24</span></td><td class="cell">24 영주여객 → 옥동 / 24 옥동 → 영주여객차고지</td><td class="cell"><span class="nw">08:50~18:25</span></td></tr>
+<tr><td class="cell"><span class="nw">25</span></td><td class="cell">25 영주여객 → 희방 / 25 희방 → 영주여객차고지</td><td class="cell"><span class="nw">06:20~20:15</span></td></tr>
+<tr><td class="cell"><span class="nw">26</span></td><td class="cell">26 영주여객 → 삼가리 / 26 삼가리 → 영주여객차고지</td><td class="cell"><span class="nw">07:30~16:05</span></td></tr>
+<tr><td class="cell"><span class="nw">27</span></td><td class="cell">27 영주여객 → 부석사 / 27 부석사 → 영주여객차고지</td><td class="cell"><span class="nw">07:50~20:20</span></td></tr>
+<tr><td class="cell"><span class="nw">28</span></td><td class="cell">28 영주여객 → 부석사 / 28 북지1리.갓띠 → 영주여객차고지</td><td class="cell"><span class="nw"></span></td></tr>
+<tr><td class="cell"><span class="nw">28-2</span></td><td class="cell">28-2 영주여객 → 무섬마을입구 / 28-2 무섬마을입구 → 영주여객차고지</td><td class="cell"><span class="nw"></span></td></tr>
+<tr><td class="cell"><span class="nw">30</span></td><td class="cell">30 영주여객 → 옹천</td><td class="cell"><span class="nw">07:40~08:20</span></td></tr>
+<tr><td class="cell"><span class="nw">30-1</span></td><td class="cell">30-1 영주여객 → 평은리</td><td class="cell"><span class="nw">06:20~06:50</span></td></tr>
+<tr><td class="cell"><span class="nw">30-2</span></td><td class="cell">30-2 영주여객 → 천본1리</td><td class="cell"><span class="nw">08:35~09:15</span></td></tr>
+<tr><td class="cell"><span class="nw">30-3</span></td><td class="cell">30-3 영주여객 → 천본1리 / 30-3 천본1리 → 영주여객차고지</td><td class="cell"><span class="nw">14:20~15:00</span></td></tr>
+<tr><td class="cell"><span class="nw">30-4</span></td><td class="cell">30-4 영주여객 → 천본1리 / 30-4 천본1리 → 영주여객차고지</td><td class="cell"><span class="nw">18:20~18:55</span></td></tr>
+<tr><td class="cell"><span class="nw">31</span></td><td class="cell">31 영주여객 → 덕골.두월 / 31 덕골.두월 → 영주여객차고지</td><td class="cell"><span class="nw">06:30~19:35</span></td></tr>
+<tr><td class="cell"><span class="nw">32</span></td><td class="cell">32 영주여객 → 설매리 / 32 설매리 → 영주여객차고지</td><td class="cell"><span class="nw">06:10~18:40</span></td></tr>
+<tr><td class="cell"><span class="nw">33</span></td><td class="cell">33 영주여객 → 삼양홈마트 / 33 삼양홈마트 → 영주여객차고지</td><td class="cell"><span class="nw">05:55~22:07</span></td></tr>
+<tr><td class="cell"><span class="nw">52</span></td><td class="cell">52 영주여객 → 상태장</td><td class="cell"><span class="nw">06:20~18:50</span></td></tr>
+<tr><td class="cell"><span class="nw">53</span></td><td class="cell">53 영주여객 → 점마 / 53 점마 → 영주여객차고지</td><td class="cell"><span class="nw">06:20~19:30</span></td></tr>
+<tr><td class="cell"><span class="nw">54</span></td><td class="cell">54 영주여객 → 옥대리 / 54 옥대리 → 영주여객차고지</td><td class="cell"><span class="nw">09:50~19:10</span></td></tr>
+<tr><td class="cell"><span class="nw">55</span></td><td class="cell">55 영주여객 → 부석사 / 55 부석사 → 영주여객차고지</td><td class="cell"><span class="nw">06:20~19:30</span></td></tr>
+<tr><td class="cell"><span class="nw">110</span></td><td class="cell">110 영주여객 → 여륵2리.탑골 / 110 여륵2리.탑골 → 영주여객차고지</td><td class="cell"><span class="nw">08:20~19:10</span></td></tr>
+<tr><td class="cell"><span class="nw">120</span></td><td class="cell">120 영주여객 → 탄산리.원암</td><td class="cell"><span class="nw">08:10~08:40</span></td></tr>
+<tr><td class="cell"><span class="nw">121</span></td><td class="cell">121 영주여객 → 소룡2리 / 121 소룡2리 → 영주여객차고지</td><td class="cell"><span class="nw">08:40~09:10</span></td></tr>
+<tr><td class="cell"><span class="nw">124</span></td><td class="cell">124 영주여객 → 옥동 / 124 옥동 → 영주여객차고지</td><td class="cell"><span class="nw">06:30~07:10</span></td></tr>
+<tr><td class="cell"><span class="nw">125</span></td><td class="cell">125 영주여객 → 소백산국립공원(회차)/죽령 / 125 죽령휴게소 → 영주여객차고지</td><td class="cell"><span class="nw">08:00~16:00</span></td></tr>
+<tr><td class="cell"><span class="nw">126</span></td><td class="cell">126 영주여객 → 삼가리 / 126 삼가리 → 영주여객차고지</td><td class="cell"><span class="nw">06:15~07:00</span></td></tr>
+<tr><td class="cell"><span class="nw">127</span></td><td class="cell">127 영주여객 → 부석사 / 127 북지1리.갓띠 → 영주여객차고지</td><td class="cell"><span class="nw">06:10~07:10</span></td></tr>
+<tr><td class="cell"><span class="nw">130</span></td><td class="cell">130 영주여객 → 옹천</td><td class="cell"><span class="nw">09:30~10:40</span></td></tr>
+<tr><td class="cell"><span class="nw">131</span></td><td class="cell">131 영주여객 → 천본1리.전진골 / 131 천본1리.전진골 → 영주여객차고지</td><td class="cell"><span class="nw">08:10~08:50</span></td></tr>
+<tr><td class="cell"><span class="nw">152</span></td><td class="cell">152 영주여객 → 대평리 / 152 대평리 → 영주여객차고지</td><td class="cell"><span class="nw">08:15~17:25</span></td></tr>
+<tr><td class="cell"><span class="nw">153</span></td><td class="cell">153 영주여객 → 점마</td><td class="cell"><span class="nw">08:10</span></td></tr>
+<tr><td class="cell"><span class="nw">154</span></td><td class="cell">154 영주여객 → 단곡1리.진막 / 154 단곡1리.진막 → 영주여객차고지</td><td class="cell"><span class="nw">06:25~07:00</span></td></tr>
+<tr><td class="cell"><span class="nw">155</span></td><td class="cell">155 영주여객 → 부석사 / 155 부석사 → 영주여객차고지</td><td class="cell"><span class="nw">07:30~08:30</span></td></tr>
+<tr><td class="cell"><span class="nw">200</span></td><td class="cell">200 영주여객 → 영주여객차고지</td><td class="cell"><span class="nw">09:00~15:20</span></td></tr>
+<tr><td class="cell"><span class="nw">210</span></td><td class="cell">210 영주여객 → 여륵2리.탑골 / 210 여륵2리.탑골 → 영주여객차고지</td><td class="cell"><span class="nw">16:40~17:30</span></td></tr>
+<tr><td class="cell"><span class="nw">220</span></td><td class="cell">220 영주여객 → 조제리.삼계 / 220 멱실 → 영주여객차고지</td><td class="cell"><span class="nw">09:50~11:30</span></td></tr>
+<tr><td class="cell"><span class="nw">221</span></td><td class="cell">221 영주여객 → 소룡2리 / 221 소룡2리 → 영주여객차고지</td><td class="cell"><span class="nw">15:00~15:35</span></td></tr>
+<tr><td class="cell"><span class="nw">224</span></td><td class="cell">224 영주여객 → 두산1리 / 224 두산1리 → 영주여객차고지</td><td class="cell"><span class="nw">16:40~18:25</span></td></tr>
+<tr><td class="cell"><span class="nw">225</span></td><td class="cell">225 영주여객 → 풍기온천 / 225 풍기온천 → 영주여객차고지</td><td class="cell"><span class="nw">07:00~18:10</span></td></tr>
+<tr><td class="cell"><span class="nw">226</span></td><td class="cell">226 영주여객 → 삼가리 / 226 삼가리 → 영주여객차고지</td><td class="cell"><span class="nw">18:00~18:50</span></td></tr>
+<tr><td class="cell"><span class="nw">227</span></td><td class="cell">227 영주여객 → 부석사 / 227 북지1리.갓띠 → 영주여객차고지</td><td class="cell"><span class="nw">16:10~17:30</span></td></tr>
+<tr><td class="cell"><span class="nw">230</span></td><td class="cell">230 영주여객 → 옹천</td><td class="cell"><span class="nw">11:25~19:10</span></td></tr>
+<tr><td class="cell"><span class="nw">231</span></td><td class="cell">231 영주여객 → 덕골.두월 / 231 덕골.두월 → 영주여객차고지</td><td class="cell"><span class="nw">10:40~11:05</span></td></tr>
+<tr><td class="cell"><span class="nw">232</span></td><td class="cell">232 영주여객 → 상운 / 232 상운 → 영주여객차고지</td><td class="cell"><span class="nw">08:10~16:10</span></td></tr>
+<tr><td class="cell"><span class="nw">252</span></td><td class="cell">252 영주여객 → 대평리 / 252 대평리 → 영주여객차고지</td><td class="cell"><span class="nw">10:30~11:05</span></td></tr>
+<tr><td class="cell"><span class="nw">253</span></td><td class="cell">253 영주여객 → 청구2리 / 253 청구2리 → 영주여객차고지</td><td class="cell"><span class="nw">09:25~18:30</span></td></tr>
+<tr><td class="cell"><span class="nw">254</span></td><td class="cell">254 영주여객 → 좌석 / 254 좌석 → 영주여객차고지</td><td class="cell"><span class="nw">07:00~18:20</span></td></tr>
+<tr><td class="cell"><span class="nw">255</span></td><td class="cell">255 영주여객 → 부석사 / 255 부석사 → 영주여객차고지</td><td class="cell"><span class="nw">17:40~18:40</span></td></tr>
+<tr><td class="cell"><span class="nw">300</span></td><td class="cell">300 영주여객 → 영주여객차고지</td><td class="cell"><span class="nw">07:00~17:50</span></td></tr>
+<tr><td class="cell"><span class="nw">310</span></td><td class="cell">310 영주여객 → 영주여객차고지</td><td class="cell"><span class="nw">16:30</span></td></tr>
+<tr><td class="cell"><span class="nw">324</span></td><td class="cell">324 영주여객 → 두산1리 / 324 두산1리 → 영주여객차고지</td><td class="cell"><span class="nw">08:50~14:40</span></td></tr>
+<tr><td class="cell"><span class="nw">327</span></td><td class="cell">327 영주여객 → 부석사 / 327 북지1리.갓띠 → 영주여객차고지</td><td class="cell"><span class="nw">06:50~08:10</span></td></tr>
+<tr><td class="cell"><span class="nw">330</span></td><td class="cell">330 영주여객 → 월전리 / 330 월전리 → 영주여객차고지</td><td class="cell"><span class="nw">12:40~13:20</span></td></tr>
+<tr><td class="cell"><span class="nw">331</span></td><td class="cell">331 영주여객 → 천본1리.전진골 / 331 천본1리.전진골 → 영주여객차고지</td><td class="cell"><span class="nw">13:00~13:40</span></td></tr>
+<tr><td class="cell"><span class="nw">332</span></td><td class="cell">332 영주여객 → 내림1리</td><td class="cell"><span class="nw">08:30</span></td></tr>
+<tr><td class="cell"><span class="nw">352</span></td><td class="cell">352 영주여객 → 대평리 / 352 대평리 → 영주여객차고지</td><td class="cell"><span class="nw">14:35~15:10</span></td></tr>
+<tr><td class="cell"><span class="nw">353</span></td><td class="cell">353 영주여객 → 선비촌</td><td class="cell"><span class="nw">11:40</span></td></tr>
+<tr><td class="cell"><span class="nw">354</span></td><td class="cell">354 영주여객 → 옥대리 / 354 선비촌 입구 → 영주여객차고지 / 354 옥대리 → 영주여객차고지</td><td class="cell"><span class="nw">08:00~12:15</span></td></tr>
+<tr><td class="cell"><span class="nw">355</span></td><td class="cell">355 영주여객 → 부석사 / 355 부석사 → 영주여객차고지</td><td class="cell"><span class="nw">13:20~14:10</span></td></tr>
+<tr><td class="cell"><span class="nw">410</span></td><td class="cell">410 영주여객 → 여륵2리.탑골 / 410 여륵2리.탑골 → 영주여객차고지</td><td class="cell"><span class="nw">14:35~15:20</span></td></tr>
+<tr><td class="cell"><span class="nw">420</span></td><td class="cell">420 영주여객 → 조제리.삼계 / 420 분계 → 영주여객차고지</td><td class="cell"><span class="nw">13:30~13:55</span></td></tr>
+<tr><td class="cell"><span class="nw">430</span></td><td class="cell">430 영주여객 → 산약테마공원</td><td class="cell"><span class="nw">15:20~16:20</span></td></tr>
+<tr><td class="cell"><span class="nw">431</span></td><td class="cell">431 영주여객 → 본동 / 431 원천 → 영주여객차고지</td><td class="cell"><span class="nw">14:30~18:25</span></td></tr>
+<tr><td class="cell"><span class="nw">432</span></td><td class="cell">432 영주여객 → 선돌 / 432 선돌 → 영주여객차고지</td><td class="cell"><span class="nw">10:20~13:05</span></td></tr>
+<tr><td class="cell"><span class="nw">454</span></td><td class="cell">454 영주여객 → 옥대리 / 454 옥대리 → 영주여객차고지</td><td class="cell"><span class="nw">13:30~14:20</span></td></tr>
+<tr><td class="cell"><span class="nw">455</span></td><td class="cell">455 영주여객 → 용암 / 455 용암 → 영주여객차고지</td><td class="cell"><span class="nw">06:50~18:00</span></td></tr>
+<tr><td class="cell"><span class="nw">510</span></td><td class="cell">510 영주여객 → 여륵2리.탑골 / 510 여륵2리.탑골 → 영주여객차고지</td><td class="cell"><span class="nw">16:40~17:30</span></td></tr>
+<tr><td class="cell"><span class="nw">520</span></td><td class="cell">520 영주여객 → 멱실 / 520 멱실 → 영주여객차고지</td><td class="cell"><span class="nw">15:00~15:30</span></td></tr>
+<tr><td class="cell"><span class="nw">532</span></td><td class="cell">532 영주여객 → 지동1리 / 532 지동1리 → 영주여객차고지</td><td class="cell"><span class="nw">11:15~11:55</span></td></tr>
+<tr><td class="cell"><span class="nw">533</span></td><td class="cell">533 영주여객 → 봉화공용터미널 / 533 봉화공용터미널 → 영주여객차고지</td><td class="cell"><span class="nw">08:30~22:05</span></td></tr>
+<tr><td class="cell"><span class="nw">550</span></td><td class="cell">550 영주여객 → 영주여객차고지</td><td class="cell"><span class="nw">13:00</span></td></tr>
+<tr><td class="cell"><span class="nw">554</span></td><td class="cell">554 영주여객 → 옥대리 / 554 병산3리.젓돌 → 영주여객차고지</td><td class="cell"><span class="nw">15:30~16:20</span></td></tr>
+<tr><td class="cell"><span class="nw">610</span></td><td class="cell">610 영주여객 → 여륵2리.탑골 / 610 여륵2리.탑골 → 영주여객차고지</td><td class="cell"><span class="nw">08:20~09:00</span></td></tr>
+<tr><td class="cell"><span class="nw">620</span></td><td class="cell">620 영주여객 → 조제리.삼계</td><td class="cell"><span class="nw">16:30~17:10</span></td></tr>
+<tr><td class="cell"><span class="nw">630</span></td><td class="cell">630 영주여객 → 월전리</td><td class="cell"><span class="nw">17:30~18:05</span></td></tr>
+<tr><td class="cell"><span class="nw">632</span></td><td class="cell">632 영주여객 → 봉화공용터미널</td><td class="cell"><span class="nw">14:00</span></td></tr>
+<tr><td class="cell"><span class="nw">710</span></td><td class="cell">710 영주여객 → 여륵2리.탑골 / 710 여륵2리.탑골 → 영주여객차고지</td><td class="cell"><span class="nw">12:40~13:25</span></td></tr>
+<tr><td class="cell"><span class="nw">720</span></td><td class="cell">720 영주여객 → 멱실</td><td class="cell"><span class="nw">18:40~19:10</span></td></tr>
+<tr><td class="cell"><span class="nw">732</span></td><td class="cell">732 영주여객 → 신암2리 / 732 신암2리 → 영주여객차고지</td><td class="cell"><span class="nw">17:00~17:45</span></td></tr>
+<tr><td class="cell"><span class="nw">832</span></td><td class="cell">832 영주여객 → 선돌 / 832 선돌 → 영주여객차고지</td><td class="cell"><span class="nw">18:50~19:30</span></td></tr>
+</tbody></table></div>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 99개와 정류장 5,173곳입니다. 자료 기준 2026-12-12. 출처: TAGO 국가대중교통정보센터 영주시(37060) 경유정류소 · 카카오맵 버스노선.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">1</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">21:25</td><td class="cell">51</td></tr>
+<tr><td class="cell">2</td><td class="cell">시내버스</td><td class="cell">07:40</td><td class="cell">17:30</td><td class="cell">57</td></tr>
+<tr><td class="cell">2-1</td><td class="cell">시내버스</td><td class="cell">07:30</td><td class="cell">19:00</td><td class="cell">26</td></tr>
+<tr><td class="cell">3</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">21:00</td><td class="cell">83</td></tr>
+<tr><td class="cell">5</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">19:55</td><td class="cell">178</td></tr>
+<tr><td class="cell">5-1</td><td class="cell">시내버스</td><td class="cell">07:00</td><td class="cell">07:20</td><td class="cell">42</td></tr>
+<tr><td class="cell">8</td><td class="cell">시내버스</td><td class="cell">06:35</td><td class="cell">21:25</td><td class="cell">33</td></tr>
+<tr><td class="cell">8-1</td><td class="cell">시내버스</td><td class="cell">06:35</td><td class="cell">21:40</td><td class="cell">32</td></tr>
+<tr><td class="cell">10</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">10:50</td><td class="cell">52</td></tr>
+<tr><td class="cell">20</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">06:40</td><td class="cell">43</td></tr>
+<tr><td class="cell">20-1</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">06:50</td><td class="cell">26</td></tr>
+<tr><td class="cell">20-2</td><td class="cell">시내버스</td><td class="cell">12:30</td><td class="cell">13:20</td><td class="cell">21</td></tr>
+<tr><td class="cell">20-3</td><td class="cell">시내버스</td><td class="cell">18:00</td><td class="cell">18:40</td><td class="cell">27</td></tr>
+<tr><td class="cell">21</td><td class="cell">시내버스</td><td class="cell">12:50</td><td class="cell">18:00</td><td class="cell">95</td></tr>
+<tr><td class="cell">21-1</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">16:55</td><td class="cell">40</td></tr>
+<tr><td class="cell">21-2</td><td class="cell">시내버스</td><td class="cell">08:20</td><td class="cell">08:55</td><td class="cell">42</td></tr>
+<tr><td class="cell">21-3</td><td class="cell">시내버스</td><td class="cell">13:30</td><td class="cell">14:05</td><td class="cell">42</td></tr>
+<tr><td class="cell">21-4</td><td class="cell">시내버스</td><td class="cell">18:40</td><td class="cell">19:10</td><td class="cell">40</td></tr>
+<tr><td class="cell">21-6</td><td class="cell">시내버스</td><td class="cell">12:50</td><td class="cell">12:50</td><td class="cell">23</td></tr>
+<tr><td class="cell">22</td><td class="cell">시내버스</td><td class="cell">06:05</td><td class="cell">22:30</td><td class="cell">48</td></tr>
+<tr><td class="cell">23</td><td class="cell">시내버스</td><td class="cell">06:40</td><td class="cell">19:30</td><td class="cell">72</td></tr>
+<tr><td class="cell">24</td><td class="cell">시내버스</td><td class="cell">08:50</td><td class="cell">18:25</td><td class="cell">69</td></tr>
+<tr><td class="cell">25</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">20:15</td><td class="cell">65</td></tr>
+<tr><td class="cell">26</td><td class="cell">시내버스</td><td class="cell">07:30</td><td class="cell">16:05</td><td class="cell">61</td></tr>
+<tr><td class="cell">27</td><td class="cell">시내버스</td><td class="cell">07:50</td><td class="cell">20:20</td><td class="cell">99</td></tr>
+<tr><td class="cell">28</td><td class="cell">시내버스</td><td class="cell">영주여객</td><td class="cell">부석사</td><td class="cell">93</td></tr>
+<tr><td class="cell">28-2</td><td class="cell">시내버스</td><td class="cell">영주여객</td><td class="cell">무섬마을입구</td><td class="cell">47</td></tr>
+<tr><td class="cell">30</td><td class="cell">시내버스</td><td class="cell">07:40</td><td class="cell">08:20</td><td class="cell">30</td></tr>
+<tr><td class="cell">30-1</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">06:50</td><td class="cell">16</td></tr>
+<tr><td class="cell">30-2</td><td class="cell">시내버스</td><td class="cell">08:35</td><td class="cell">09:15</td><td class="cell">21</td></tr>
+<tr><td class="cell">30-3</td><td class="cell">시내버스</td><td class="cell">14:20</td><td class="cell">15:00</td><td class="cell">44</td></tr>
+<tr><td class="cell">30-4</td><td class="cell">시내버스</td><td class="cell">18:20</td><td class="cell">18:55</td><td class="cell">43</td></tr>
+<tr><td class="cell">31</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">19:35</td><td class="cell">30</td></tr>
+<tr><td class="cell">32</td><td class="cell">시내버스</td><td class="cell">06:10</td><td class="cell">18:40</td><td class="cell">54</td></tr>
+<tr><td class="cell">33</td><td class="cell">시내버스</td><td class="cell">05:55</td><td class="cell">22:07</td><td class="cell">77</td></tr>
+<tr><td class="cell">52</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">18:50</td><td class="cell">23</td></tr>
+<tr><td class="cell">53</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">19:30</td><td class="cell">60</td></tr>
+<tr><td class="cell">54</td><td class="cell">시내버스</td><td class="cell">09:50</td><td class="cell">19:10</td><td class="cell">61</td></tr>
+<tr><td class="cell">55</td><td class="cell">시내버스</td><td class="cell">06:20</td><td class="cell">19:30</td><td class="cell">78</td></tr>
+<tr><td class="cell">110</td><td class="cell">시내버스</td><td class="cell">08:20</td><td class="cell">19:10</td><td class="cell">43</td></tr>
+<tr><td class="cell">120</td><td class="cell">시내버스</td><td class="cell">08:10</td><td class="cell">08:40</td><td class="cell">33</td></tr>
+<tr><td class="cell">121</td><td class="cell">시내버스</td><td class="cell">08:40</td><td class="cell">09:10</td><td class="cell">54</td></tr>
+<tr><td class="cell">124</td><td class="cell">시내버스</td><td class="cell">06:30</td><td class="cell">07:10</td><td class="cell">68</td></tr>
+<tr><td class="cell">125</td><td class="cell">시내버스</td><td class="cell">08:00</td><td class="cell">16:00</td><td class="cell">69</td></tr>
+<tr><td class="cell">126</td><td class="cell">시내버스</td><td class="cell">06:15</td><td class="cell">07:00</td><td class="cell">64</td></tr>
+<tr><td class="cell">127</td><td class="cell">시내버스</td><td class="cell">06:10</td><td class="cell">07:10</td><td class="cell">96</td></tr>
+<tr><td class="cell">130</td><td class="cell">시내버스</td><td class="cell">09:30</td><td class="cell">10:40</td><td class="cell">34</td></tr>
+<tr><td class="cell">131</td><td class="cell">시내버스</td><td class="cell">08:10</td><td class="cell">08:50</td><td class="cell">36</td></tr>
+<tr><td class="cell">152</td><td class="cell">시내버스</td><td class="cell">08:15</td><td class="cell">17:25</td><td class="cell">34</td></tr>
+<tr><td class="cell">153</td><td class="cell">시내버스</td><td class="cell">08:10</td><td class="cell">08:10</td><td class="cell">35</td></tr>
+<tr><td class="cell">154</td><td class="cell">시내버스</td><td class="cell">06:25</td><td class="cell">07:00</td><td class="cell">56</td></tr>
+<tr><td class="cell">155</td><td class="cell">시내버스</td><td class="cell">07:30</td><td class="cell">08:30</td><td class="cell">86</td></tr>
+<tr><td class="cell">200</td><td class="cell">시내버스</td><td class="cell">09:00</td><td class="cell">15:20</td><td class="cell">18</td></tr>
+<tr><td class="cell">210</td><td class="cell">시내버스</td><td class="cell">16:40</td><td class="cell">17:30</td><td class="cell">62</td></tr>
+<tr><td class="cell">220</td><td class="cell">시내버스</td><td class="cell">09:50</td><td class="cell">11:30</td><td class="cell">47</td></tr>
+<tr><td class="cell">221</td><td class="cell">시내버스</td><td class="cell">15:00</td><td class="cell">15:35</td><td class="cell">51</td></tr>
+<tr><td class="cell">224</td><td class="cell">시내버스</td><td class="cell">16:40</td><td class="cell">18:25</td><td class="cell">69</td></tr>
+<tr><td class="cell">225</td><td class="cell">시내버스</td><td class="cell">07:00</td><td class="cell">18:10</td><td class="cell">55</td></tr>
+<tr><td class="cell">226</td><td class="cell">시내버스</td><td class="cell">18:00</td><td class="cell">18:50</td><td class="cell">64</td></tr>
+<tr><td class="cell">227</td><td class="cell">시내버스</td><td class="cell">16:10</td><td class="cell">17:30</td><td class="cell">103</td></tr>
+<tr><td class="cell">230</td><td class="cell">시내버스</td><td class="cell">11:25</td><td class="cell">19:10</td><td class="cell">25</td></tr>
+<tr><td class="cell">231</td><td class="cell">시내버스</td><td class="cell">10:40</td><td class="cell">11:05</td><td class="cell">27</td></tr>
+<tr><td class="cell">232</td><td class="cell">시내버스</td><td class="cell">08:10</td><td class="cell">16:10</td><td class="cell">59</td></tr>
+<tr><td class="cell">252</td><td class="cell">시내버스</td><td class="cell">10:30</td><td class="cell">11:05</td><td class="cell">33</td></tr>
+<tr><td class="cell">253</td><td class="cell">시내버스</td><td class="cell">09:25</td><td class="cell">18:30</td><td class="cell">55</td></tr>
+<tr><td class="cell">254</td><td class="cell">시내버스</td><td class="cell">07:00</td><td class="cell">18:20</td><td class="cell">68</td></tr>
+<tr><td class="cell">255</td><td class="cell">시내버스</td><td class="cell">17:40</td><td class="cell">18:40</td><td class="cell">79</td></tr>
+<tr><td class="cell">300</td><td class="cell">시내버스</td><td class="cell">07:00</td><td class="cell">17:50</td><td class="cell">38</td></tr>
+<tr><td class="cell">310</td><td class="cell">시내버스</td><td class="cell">16:30</td><td class="cell">16:30</td><td class="cell">29</td></tr>
+<tr><td class="cell">324</td><td class="cell">시내버스</td><td class="cell">08:50</td><td class="cell">14:40</td><td class="cell">69</td></tr>
+<tr><td class="cell">327</td><td class="cell">시내버스</td><td class="cell">06:50</td><td class="cell">08:10</td><td class="cell">94</td></tr>
+<tr><td class="cell">330</td><td class="cell">시내버스</td><td class="cell">12:40</td><td class="cell">13:20</td><td class="cell">55</td></tr>
+<tr><td class="cell">331</td><td class="cell">시내버스</td><td class="cell">13:00</td><td class="cell">13:40</td><td class="cell">33</td></tr>
+<tr><td class="cell">332</td><td class="cell">시내버스</td><td class="cell">08:30</td><td class="cell">08:30</td><td class="cell">27</td></tr>
+<tr><td class="cell">352</td><td class="cell">시내버스</td><td class="cell">14:35</td><td class="cell">15:10</td><td class="cell">33</td></tr>
+<tr><td class="cell">353</td><td class="cell">시내버스</td><td class="cell">11:40</td><td class="cell">11:40</td><td class="cell">25</td></tr>
+<tr><td class="cell">354</td><td class="cell">시내버스</td><td class="cell">08:00</td><td class="cell">12:15</td><td class="cell">92</td></tr>
+<tr><td class="cell">355</td><td class="cell">시내버스</td><td class="cell">13:20</td><td class="cell">14:10</td><td class="cell">83</td></tr>
+<tr><td class="cell">410</td><td class="cell">시내버스</td><td class="cell">14:35</td><td class="cell">15:20</td><td class="cell">47</td></tr>
+<tr><td class="cell">420</td><td class="cell">시내버스</td><td class="cell">13:30</td><td class="cell">13:55</td><td class="cell">42</td></tr>
+<tr><td class="cell">430</td><td class="cell">시내버스</td><td class="cell">15:20</td><td class="cell">16:20</td><td class="cell">29</td></tr>
+<tr><td class="cell">431</td><td class="cell">시내버스</td><td class="cell">14:30</td><td class="cell">18:25</td><td class="cell">35</td></tr>
+<tr><td class="cell">432</td><td class="cell">시내버스</td><td class="cell">10:20</td><td class="cell">13:05</td><td class="cell">47</td></tr>
+<tr><td class="cell">454</td><td class="cell">시내버스</td><td class="cell">13:30</td><td class="cell">14:20</td><td class="cell">61</td></tr>
+<tr><td class="cell">455</td><td class="cell">시내버스</td><td class="cell">06:50</td><td class="cell">18:00</td><td class="cell">86</td></tr>
+<tr><td class="cell">510</td><td class="cell">시내버스</td><td class="cell">16:40</td><td class="cell">17:30</td><td class="cell">62</td></tr>
+<tr><td class="cell">520</td><td class="cell">시내버스</td><td class="cell">15:00</td><td class="cell">15:30</td><td class="cell">48</td></tr>
+<tr><td class="cell">532</td><td class="cell">시내버스</td><td class="cell">11:15</td><td class="cell">11:55</td><td class="cell">55</td></tr>
+<tr><td class="cell">533</td><td class="cell">시내버스</td><td class="cell">08:30</td><td class="cell">22:05</td><td class="cell">70</td></tr>
+<tr><td class="cell">550</td><td class="cell">시내버스</td><td class="cell">13:00</td><td class="cell">13:00</td><td class="cell">76</td></tr>
+<tr><td class="cell">554</td><td class="cell">시내버스</td><td class="cell">15:30</td><td class="cell">16:20</td><td class="cell">58</td></tr>
+<tr><td class="cell">610</td><td class="cell">시내버스</td><td class="cell">08:20</td><td class="cell">09:00</td><td class="cell">47</td></tr>
+<tr><td class="cell">620</td><td class="cell">시내버스</td><td class="cell">16:30</td><td class="cell">17:10</td><td class="cell">27</td></tr>
+<tr><td class="cell">630</td><td class="cell">시내버스</td><td class="cell">17:30</td><td class="cell">18:05</td><td class="cell">23</td></tr>
+<tr><td class="cell">632</td><td class="cell">시내버스</td><td class="cell">14:00</td><td class="cell">14:00</td><td class="cell">28</td></tr>
+<tr><td class="cell">710</td><td class="cell">시내버스</td><td class="cell">12:40</td><td class="cell">13:25</td><td class="cell">62</td></tr>
+<tr><td class="cell">720</td><td class="cell">시내버스</td><td class="cell">18:40</td><td class="cell">19:10</td><td class="cell">24</td></tr>
+<tr><td class="cell">732</td><td class="cell">시내버스</td><td class="cell">17:00</td><td class="cell">17:45</td><td class="cell">46</td></tr>
+<tr><td class="cell">832</td><td class="cell">시내버스</td><td class="cell">18:50</td><td class="cell">19:30</td><td class="cell">55</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>한국폴리텍대학 → 한국폴리텍대학</b> (51개 정류장) — 한국폴리텍대학 · 시민운동장앞 · 경북전문대학교 · 남부육거리 · 영주볼링장 · 영주시보건소 · 영주시청 · 영주역 · 대영연합의원 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 서부초등학교 · 현대아파트 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 주공3단지 · 삼성전자서비스센터 앞 · 영주법원 · 더리브스위트엠 · 영주 적십자 병원 · 영주종합터미널 · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 영광중학교건너 · 제일교회 · 시의회건너 · 백마가구사앞 · 장춘당약국 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 영주시청좌측 · 영주시보건소 · 영주볼링장건너 · 남부초등학교건너 · 경북전문대학교건너 · 시민운동장 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">2번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>한국폴리텍대학 → 한국폴리텍대학</b> (57개 정류장) — 한국폴리텍대학 · 신광교회 · 현대아파트 · 영주시보건소 · 영주시청 · 영주역 · 대영연합의원 · 괴산올갱이 · 현대2차강변타운 · 가흥초등학교 · 자인병원 · 농협가흥지점 · 코아루노블아파트 · 영주 적십자 병원 · 영주종합터미널 · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 영광중학교건너 · 제일교회 · 시의회건너 · 백마가구사앞 · 장춘당약국 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 한국국제조리고등학교 · 영주고등학교 · 청구아파트앞 · 청구아파트후문 · 화성라온빌아파트 · 세영체시빌앞 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널 · 적십자 병원 · 선비도서관 · 부영아파트 · 부영아파트 · 가흥초등학교 · 현대2차강변타운 · 시장순대 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 영주시청좌측 · 영주시보건소 · 신광교회 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">2-1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>한국폴리텍대학 → 한국폴리텍대학</b> (26개 정류장) — 한국폴리텍대학 · 신광교회 · 현대아파트 · 영주시보건소 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 휴천1동주민센터 · 영주중학교 · 한국국제조리고등학교 · 영주고등학교 · 청구아파트앞 · 청구아파트후문 · 화성라온빌아파트 · 세영체시빌앞 · 세영첼시빌아파트 · 영주중학교 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 철도공사건너 · 영주시보건소 · 신광교회 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=2-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">3번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>한국폴리텍대학 → 한국폴리텍대학</b> (83개 정류장) — 한국폴리텍대학 · 가흥주공임대아파트 · 센텀파크.피카소 · 세영리첼.자인병원 · 가흥초등학교 · 현대2차강변타운 · 시장순대 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 철도공사 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 경북약국 · 중앙시장 · KT&amp;G영주지점 · 건강나라 · 영주법원 · 더리브스위트엠 · 영주 적십자 병원 · 영주종합터미널 · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 영광중학교건너 · 제일교회 · 시의회건너 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 덕산빌라 · 청구아파트앞 · 청구아파트후문 · 화성라온빌아파트 · 세영체시빌앞 · 한국국제조리고등학교 · 영주고등학교 · 용암교차로 · 경일아파트 · SK주유소앞 · 장미마을아파트 · 코아루아파트 · 비상급수대앞 · 영화빌 · 보름골 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널 · 적십자 병원 · 행복정원 · 영주경찰서 · 건강나라건너 · 설악건강원 · 소백산약국 · 아디다스 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 대경주유소 · 영주역 · 대영연합의원 · 괴산올갱이 · 현대2차강변타운 · 가흥초등학교 · 자인병원 · 세영리첼아파트 · 센텀파크.피카소 · 가흥주공임대아파트 · 시민운동장 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>반구 → 반구</b> (73개 정류장) — 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 경북전문대학교 · 남부육거리 · 영주볼링장 · 영주시보건소 · 영주시청 · 영주역 · 대영연합의원 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 경북약국 · 중앙시장 · 영광중학교건너 · 제일교회 · 시의회건너 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 덕산빌라 · 청구아파트앞 · 청구아파트후문 · 화성라온빌아파트 · 세영체시빌앞 · 한국국제조리고등학교 · 영주고등학교 · 용암교차로 · 경일아파트 · SK주유소앞 · 장미마을아파트 · 코아루아파트 · 비상급수대앞 · 영화빌 · 보름골 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 영주시의회 · 제일교회 · 영광중학교 · 롯데시네마 · 소백산약국 · 아디다스 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 영주시청좌측 · 영주시보건소 · 영주볼링장건너 · 남부초등학교건너 · 경북전문대학교건너 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구</p>
+<p class="desc"><b>영주여객 → 한국폴리텍대학</b> (105개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 영주시청좌측 · 영주시보건소 · 영주볼링장건너 · 남부초등학교건너 · 경북전문대학교건너 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 두전3리.고지골 · 두전2리.모전 · 갈산2리 · 파지리 · 갈산2리 · 두전2리.모전 · 두전3리.고지골 · 장수 · 화기리 · 호문.곰실.보통골.갈골 · 토계 · 호구실 · 소룡3리 · 소룡리 · 소룡2리 · 소룡리 · 소룡3리 · 호구실 · 토계 · 호문.곰실.보통골.갈골 · 화기리 · 장수 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 경북전문대학교 · 남부육거리 · 영주볼링장 · 영주시보건소 · 영주시청 · 영주역 · 대영연합의원 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 경북약국 · 중앙시장 · 영광중학교건너 · 제일교회 · 시의회건너 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영광고등학교 · 영광고교 · 영광고등학교 · 상망육교 · 장미마을아파트 · 코아루아파트 · 비상급수대앞 · 영화빌 · 보름골 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 영주시의회 · 제일교회 · 영광중학교 · 롯데시네마 · 소백산약국 · 아디다스 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 영주시청좌측 · 영주시보건소 · 영주볼링장건너 · 남부초등학교건너 · 경북전문대학교건너 · 시민운동장 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=5%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5-1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>청구아파트앞 → 반구</b> (42개 정류장) — 청구아파트앞 · 청구아파트후문 · 화성라온빌아파트 · 세영체시빌앞 · 용암교차로 · 경일아파트 · SK주유소앞 · 장미마을아파트 · 코아루아파트 · 비상급수대앞 · 영화빌 · 보름골 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 영주시의회 · 제일교회 · 영광중학교 · 롯데시네마 · 소백산약국 · 아디다스 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 영주시청좌측 · 영주시보건소 · 영주볼링장건너 · 남부초등학교건너 · 경북전문대학교건너 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구</p>
+<p class="links"><a href="https://map.kakao.com/?q=5-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>한국폴리텍대학 → 한국폴리텍대학</b> (33개 정류장) — 한국폴리텍대학 · 시민운동장앞 · 경북전문대학교 · 남부육거리 · 영주볼링장 · 영주시보건소 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 롯데시네마 · KT&amp;G영주지점 · 건강나라 · 주공3단지 · 주공3단지 · 영주여자중학교 · 제일고등학교 · 영주종합터미널 · 적십자 병원 · 선비도서관 · 부영아파트 · 부영아파트 · 세영리첼아파트 · 센텀파크.피카소 · 가흥주공임대아파트 · 시민운동장 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=8%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8-1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>한국폴리텍대학 → 한국폴리텍대학</b> (32개 정류장) — 한국폴리텍대학 · 가흥주공임대아파트 · 센텀파크.피카소 · 세영리첼.자인병원 · 농협가흥지점 · 코아루노블아파트 · 영주 적십자 병원 · 영주종합터미널 · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 주공3단지 · 삼성전자서비스센터 앞 · 건강나라건너 · 설악건강원 · 영광중학교건너 · 제일교회 · 시의회건너 · 백마가구사앞 · 장춘당약국 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 철도공사건너 · 영주시보건소 · 영주볼링장건너 · 남부초등학교건너 · 경북전문대학교건너 · 시민운동장 · 한국폴리텍대학</p>
+<p class="links"><a href="https://map.kakao.com/?q=8-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">10번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (28개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 창진동 · 창진동 · 일원리 · 일원리 · 일원리 · 안심1리 · 영주시농업기술센터 · 신전1리 · 신전3리.향산 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>두전1리 → 영주여객차고지</b> (24개 정류장) — 두전1리 · 묵리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 신전3리.향산 · 신전1리 · 영주시농업기술센터 · 안심1리 · 일원리 · 일원리 · 일원리 · 창진동 · 창진동 · 창진동 · 창진 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=10%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">20번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 멱실</b> (21개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 탄산리.원암 · 탄산리.원암 · 샛골 · 분계 · 멱실</p>
+<p class="desc"><b>멱실 → 영주여객차고지</b> (22개 정류장) — 멱실 · 조제리.삼계 · 금영골 · 대양리.화방 · 대양리.문고개.궁터 · 대양리.전닷 · 새마을 · 월호리.월곡 · 월호리.황영골 · 월호리 · 적동리삼거리 · 문수역 · 적동1리 · 적동리.장암 · 적동리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=20%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">20-1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 미림</b> (26개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 종릉 · 유천 · 막현 · 노트리교 · 석천 · 녹동 · 용혈리 · 용혈2리 · 용혈리 · 녹동 · 석천 · 수도리 · 월전리 · 용혈1리 · 미림</p>
+<p class="links"><a href="https://map.kakao.com/?q=20-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">20-2번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 용혈2리</b> (21개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 방갓마을 · 아천마을 · 적동리삼거리 · 문수역 · 막현 · 유천 · 종릉 · 유천 · 막현 · 노트리교 · 석천 · 녹동 · 용혈리 · 용혈2리</p>
+<p class="links"><a href="https://map.kakao.com/?q=20-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">20-3번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 용혈2리</b> (27개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방1리.자만동 · 종릉 · 유천 · 막현 · 노트리교 · 수도리 · 월전리 · 용혈1리 · 미림 · 용혈1리 · 월전리 · 수도리 · 석천 · 녹동 · 용혈리 · 용혈2리</p>
+<p class="links"><a href="https://map.kakao.com/?q=20-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">21번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 감천</b> (23개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 영주IC.꽃계 · 갈산3리 · 유1리 · 유2리 · 대맥3리 · 감천</p>
+<p class="desc"><b>영주여객 → 소룡2리</b> (24개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 화기리 · 호문.곰실.보통골.갈골 · 토계 · 호구실 · 소룡3리 · 소룡리 · 소룡2리</p>
+<p class="desc"><b>소룡2리 → 영주여객차고지</b> (27개 정류장) — 소룡2리 · 소룡리 · 소룡3리 · 호구실 · 토계 · 호문.곰실.보통골.갈골 · 화기리 · 장수 · 두전3리.고지골 · 두전2리.모전 · 갈산2리 · 파지리 · 갈산2리 · 두전2리.모전 · 두전3리.고지골 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 영주여객차고지</p>
+<p class="desc"><b>감천 → 영주여객차고지</b> (21개 정류장) — 감천 · 대맥3리 · 유2리 · 유1리 · 갈산3리 · 영주IC.꽃계 · 장수 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=21%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">21-1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 성곡리</b> (22개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 갈산2리.바우실 · 갈산1리.갈미 · 갈산1리 · 갈산1리 · 성곡리</p>
+<p class="desc"><b>성곡리 → 영주여객차고지</b> (18개 정류장) — 성곡리 · 갈산1리 · 갈산1리 · 갈산리 · 영주IC.꽃계 · 장수 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=21-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">21-2번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 성곡리</b> (23개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 영주IC.꽃계 · 갈산3리 · 갈산리 · 갈산1리 · 갈산1리 · 성곡리</p>
+<p class="desc"><b>성곡리 → 영주여객차고지</b> (19개 정류장) — 성곡리 · 갈산1리 · 갈산1리 · 갈산1리.갈미 · 갈산2리.바우실 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=21-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">21-3번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 성곡리</b> (23개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 영주IC.꽃계 · 갈산3리 · 갈산리 · 갈산1리 · 갈산1리 · 성곡리</p>
+<p class="desc"><b>성곡리 → 영주여객차고지</b> (19개 정류장) — 성곡리 · 갈산1리 · 갈산1리 · 갈산1리.갈미 · 갈산2리.바우실 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=21-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">21-4번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 성곡리</b> (23개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 영주IC.꽃계 · 갈산3리 · 갈산리 · 갈산1리 · 갈산1리 · 성곡리</p>
+<p class="desc"><b>성곡리 → 영주여객차고지</b> (17개 정류장) — 성곡리 · 갈산1리 · 갈산1리 · 갈산1리.갈미 · 갈산2리.바우실 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=21-4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">21-6번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 감천</b> (23개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 영주IC.꽃계 · 갈산3리 · 유1리 · 유2리 · 대맥3리 · 감천</p>
+<p class="links"><a href="https://map.kakao.com/?q=21-6%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">22번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 동양대학교</b> (24개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 풍기읍오거리 · 풍기읍 · 교촌리 · 한양아파트 · 동양대학교 · 동양대학교</p>
+<p class="desc"><b>동양대학교 → 영주여객차고지</b> (24개 정류장) — 동양대학교 · 한양아파트 · 교촌리 · 서부리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=22%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">23번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 하촌3리</b> (37개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 금강주유소 · 홍삼센터앞 · 동부1리 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 봉현면사무소 · 일반산업단지 · 대촌 · 한천리.범천골 · 샘골 · 유전1리 · 유전1리 · 노좌 · 하촌1리 · 하촌 · 하촌2리 · 하촌3리</p>
+<p class="desc"><b>하촌3리 → 영주여객차고지</b> (35개 정류장) — 하촌3리 · 하촌2리 · 하촌 · 하촌1리 · 노좌 · 유전1리 · 유전1리 · 샘골 · 한천리.범천골 · 대촌 · 일반산업단지 · 봉현면사무소 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 동부1리 · 홍삼센터앞 · 금강주유소 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=23%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">24번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옥동</b> (34개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 필두 · 상줄동 · 줄포 · 줄포 · 상줄동 · 상줄동 · 내줄리 · 영주시립병원 · 내줄리 · 신전1리 · 신전리.안심리 · 생현리 · 금강주유소 · 홍삼센터앞 · 동부1리 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 전구리마을회관 · 옥동</p>
+<p class="desc"><b>옥동 → 영주여객차고지</b> (35개 정류장) — 옥동 · 전구리 · 두산1리 · 두산2리 · 두산2리.소미 · 지경터경로당 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 동부1리 · 홍삼센터앞 · 금강주유소 · 생현1리 · 신전2리 · 신전1리 · 내줄리 · 내줄리 마을회관 · 영주시립병원 · 내줄리 · 상줄동 · 상줄동 · 줄포 · 줄포 · 상줄동 · 필두 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=24%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">25번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 희방</b> (35개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 전구리 · 백신1리 · 백신2리 · 창락리 · 창락1리 · 풍기온천 · 수철리 · 수철 · 수철 · 수철리 · 희방</p>
+<p class="desc"><b>희방 → 영주여객차고지</b> (30개 정류장) — 희방 · 수철리 · 수철 · 수철 · 수철리 · 풍기온천 · 창락1리 · 창락리 · 백신1리 · 전구리 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=25%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">26번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 삼가리</b> (31개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부3리 · 교촌1리.향교앞 · 임실 · 금계2리 · 금계 · 연풍사 · 욱금리 · 삼가리 · 삼가교입구 · 삼가리</p>
+<p class="desc"><b>삼가리 → 영주여객차고지</b> (30개 정류장) — 삼가리 · 삼가교입구 · 삼가리 · 욱금리 · 연풍사 · 금계 · 금계2리 · 임실 · 교촌1리.향교앞 · 서부3리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=26%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">27번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (50개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부리 · 교촌리 · 한양아파트 · 동양대학교 · 동양대학교 · 풍기인삼시장 · 미곡리 · 안미곡리 · 태장3리 · 태장2리 · 석교2리.돌다리 · 소수서원 · 선비촌 · 선비세상 · 청구2리.선돌 · 단곡1리.진막 · 옥대리 · 옥대리 · 은행정 · 노곡1리.두신동 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>부석사 → 영주여객차고지</b> (49개 정류장) — 부석사 · 부석사 입구 · 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 부석면사무소 · 부석중학교 · 노곡1리.두신동 · 은행정 · 옥대리 · 옥대리 · 단곡1리.진막 · 청구2리.선돌 · 선비세상 · 선비촌 입구 · 선비촌 · 소수서원 · 순흥 · 석교2리.돌다리 · 태장2리 · 안미곡리 · 미곡리 · 풍기인삼시장 · 동양대학교 · 동양대학교 · 한양아파트 · 교촌리 · 서부리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=27%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">28번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (48개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 대경주유소 · 영주역 · 대영연합의원 · 괴산올갱이 · 영주법원 · 더리브스위트엠 · 영주 적십자 병원 · 영주종합터미널 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 풍기읍 · 교촌리 · 한양아파트 · 동양대학교 · 동양대학교 · 풍기인삼시장 · 미곡리 · 안미곡리 · 태장2리 · 석교2리.돌다리 · 소수서원 · 선비촌 · 청구2리.선돌 · 은행정 · 노곡1리.두신동 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>북지1리.갓띠 → 영주여객차고지</b> (45개 정류장) — 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 노곡1리.두신동 · 은행정 · 청구2리.선돌 · 선비촌 입구 · 선비촌 · 소수서원 · 석교2리.돌다리 · 태장2리 · 안미곡리 · 미곡리 · 풍기인삼시장 · 동양대학교 · 한양아파트 · 교촌리 · 풍기읍 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널 · 적십자 병원 · 행복정원 · 영주경찰서 · 시장순대 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 철도공사 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=28%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">28-2번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 무섬마을입구</b> (23개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 영주여자중학교 · 제일고등학교 · 영주종합터미널 · 적십자 병원 · 행복정원 · 영주경찰서 · 시장순대 · 영주농협꽃동산지점 · 그랜드모텔 · 영주역건너 · 철도공사 · 파머스마켓 · 방갓마을 · 아천마을 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 탄산리.원암 · 무섬마을입구</p>
+<p class="desc"><b>무섬마을입구 → 영주여객차고지</b> (24개 정류장) — 무섬마을입구 · 탄산리.원암 · 월호 · 월호리.월곡 · 월호리.황영골 · 월호리 · 아천마을 · 방갓마을 · 조암동 · 대경주유소 · 영주역 · 대영연합의원 · 괴산올갱이 · 영주법원 · 더리브스위트엠 · 영주 적십자 병원 · 영주종합터미널 · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=28-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">30번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옹천</b> (30개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 운문리 · 운문리 · 평은정류장 · 동호이주단지 · 동막 · 새터 · 예고개 · 오운 · 오운 · 오운1리 · 금곡마을 · 운곡보건진료소 · 지곡1리 · 금학사입구 · 산약테마공원 · 옹천</p>
+<p class="links"><a href="https://map.kakao.com/?q=30%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">30-1번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 평은리</b> (16개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 평은삼거리 · 평은리</p>
+<p class="links"><a href="https://map.kakao.com/?q=30-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">30-2번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 천본1리</b> (21개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 평은삼거리 · 평은리 · 평은리 · 천본2리 · 천본1리.전진골 · 서부름 · 천본1리</p>
+<p class="links"><a href="https://map.kakao.com/?q=30-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">30-3번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 천본1리</b> (23개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 신천2리.새해 · 평은면사무소 · 평은삼거리 · 평은리 · 평은리 · 천본2리 · 천본1리.전진골 · 서부름 · 천본1리</p>
+<p class="desc"><b>천본1리 → 영주여객차고지</b> (21개 정류장) — 천본1리 · 서부름 · 천본1리.전진골 · 천본2리 · 평은리 · 평은리 · 평은 · 운문1리 · 운문1리 · 만방리 · 만방 · 운문2리 · 초계골 · 적동2리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=30-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">30-4번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 천본1리</b> (22개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 평은면사무소 · 평은삼거리 · 평은리 · 평은리 · 천본2리 · 천본1리.전진골 · 서부름 · 천본1리</p>
+<p class="desc"><b>천본1리 → 영주여객차고지</b> (21개 정류장) — 천본1리 · 서부름 · 천본1리.전진골 · 천본2리 · 평은리 · 평은리 · 평은 · 운문1리 · 운문1리 · 만방리 · 만방 · 운문2리 · 초계골 · 적동2리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=30-4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">31번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 덕골.두월</b> (17개 정류장) — 영주여객 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 세영체시빌아파트 · 한국국제조리고등학교 · 한일교회 · 둘구비 · 용상1리.배해 · 용상2리 · 용상2리.어위실 · 두월교차로 · 두월2리.해맬 · 돌고개 · 두월2리.해맬 · 시르미.해멜 · 덕골.두월</p>
+<p class="desc"><b>덕골.두월 → 영주여객차고지</b> (13개 정류장) — 덕골.두월 · 시르미.해멜 · 두월교차로 · 용상2리.어위실 · 용상2리 · 용상1리.배해 · 둘구비 · 한일교회 · 한국국제조리고등학교 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=31%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">32번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 설매리</b> (28개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 웃무리마을 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 석포 · 번개 · 석포1리.번개 · 석포1리 · 석포1리 · 소바우 · 지동1리 · 지동1리 · 설매.큰마 · 설매 · 설매리</p>
+<p class="desc"><b>설매리 → 영주여객차고지</b> (26개 정류장) — 설매리 · 설매.큰마 · 지동1리 · 지동1리 · 소바우 · 석포1리 · 석포1리 · 석포1리.번개 · 번개 · 석포 · 석포2리.야곡 · 이산초등학교 · 석포 · 원리 · 이산면사무소 · 원리 · 원리 · 관음사삼거리 · 웃무리마을 · 경일아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=32%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">33번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 삼양홈마트</b> (44개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영주고추시장 · 단운 · 다미안의원 · 못골마을 · 삽제 · 삽제주유소 · 문단1리.사암 · 문단1리 · 신암리 · 배진기 · 원구 · 문단리.동산목 · 동산목 · 도촌리.사령당 · 도촌초등학교 · 율리 · 적덕2리 · 소지골 · 적덕리 · 해저1리.바래미 · 해저 · 해저1리 · 소란상회 · 봉화역 · 해저리 · 봉화군청 · 봉화우체국 · 내성리 · 농협군지부 · 읍사무소앞 · KG하이빌 · 명성아파트.톱텍시티파크 · 인터넷고 · 아파트앞 · 삼양홈마트</p>
+<p class="desc"><b>삼양홈마트 → 영주여객차고지</b> (33개 정류장) — 삼양홈마트 · 해저리 · 봉화역 · 소란상회 · 해저1리 · 해저1리.바래미 · 적덕리 · 소지골 · 적덕2리 · 율리 · 도촌초등학교 · 사령당 · 동산목 · 문단리.동산목 · 원구 · 배진기 · 신암리 · 문단1리 · 문단1리 · 삽제 · 삽제 · 못골마을 · 다미안의원 · 단운 · 영주고추시장 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=33%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">52번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 상태장</b> (23개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 아지동 · 오계2리 · 오계1리 · 오계1리 · 단촌리 · 새마 · 대평리 · 단촌2리 · 태장3리 · 하태장 · 태장리 · 상태장</p>
+<p class="links"><a href="https://map.kakao.com/?q=52%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">53번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 점마</b> (30개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 지동1리.재배.못골 · 지동2리 · 지동3리.호방골 · 석교리 · 석교1리 · 순흥 · 내죽1리 · 내죽2리 · 배점1리.하평 · 배점2리 · 배점2리 · 덕현 · 점마</p>
+<p class="desc"><b>점마 → 영주여객차고지</b> (30개 정류장) — 점마 · 덕현 · 배점2리 · 배점2리 · 배점1리.하평 · 내죽2리 · 내죽1리 · 석교1리 · 석교리 · 지동3리.호방골 · 지동2리 · 지동1리.재배.못골 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=53%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">54번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옥대리</b> (32개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동원2리 · 동원1리.구미 · 단산.오상 · 동원1리.구미 · 동원2리 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 남동 · 병산1리 · 병산2리 · 병산3리.젓돌 · 옥대리 · 옥대리 · 옥대리</p>
+<p class="desc"><b>옥대리 → 영주여객차고지</b> (29개 정류장) — 옥대리 · 옥대리 · 옥대리 · 병산3리.젓돌 · 병산2리 · 병산1리 · 남동 · 구구1리 · 사천2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=54%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">55번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (40개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영광고등학교 · 영광고교 · 보름골 · 상망동 · 상망동 · 진우 · 조와리 · 조와동 · 오상입구 · 화천리 · 너운티 · 감곡1리 · 도봉 · 보계1리.광창 · 상석.평촌 · 도탄 · 도탄 · 수사 · 명암정 · 우곡리 · 우곡리 · 부석주유소 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>부석사 → 영주여객차고지</b> (38개 정류장) — 부석사 · 부석사 입구 · 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 부석면사무소 · 부석중학교 · 부석주유소 · 우곡리 · 우곡리 · 명암정 · 수사 · 도탄 · 도탄 · 상석.평촌 · 보계1리.광창 · 도봉 · 감곡1리 · 너운티 · 화천리 · 오상입구 · 조와동 · 조와리 · 진우 · 상망동 · 상망동 · 보름골 · 영광고교 · 영광고등학교 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=55%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">110번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (23개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전3리.향산 · 생현2리 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>여륵2리.탑골 → 영주여객차고지</b> (20개 정류장) — 여륵2리.탑골 · 여륵2리 · 용산2리 · 용산2리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 신전3리.향산 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=110%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">120번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 탄산리.원암</b> (33개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 새마을 · 대양리.전닷 · 대양리.문고개.궁터 · 대양리.화방 · 금영골 · 조제리.삼계 · 분계 · 멱실 · 분계 · 조제리.삼계 · 금영골 · 대양리.화방 · 대양리.문고개.궁터 · 대양리.전닷 · 새마을 · 월호 · 탄산리.원암</p>
+<p class="links"><a href="https://map.kakao.com/?q=120%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">121번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 소룡2리</b> (27개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 화기리 · 호문.곰실.보통골.갈골 · 토계 · 호구실 · 소룡3리 · 소룡3리.소룡산 · 소룡3리 · 소룡3리 · 소룡리 · 소룡2리</p>
+<p class="desc"><b>소룡2리 → 영주여객차고지</b> (27개 정류장) — 소룡2리 · 소룡리 · 소룡3리 · 소룡3리 · 소룡3리.소룡산 · 호문3리.갈골 · 호문3리 · 호문3리 · 호문3리 · 호문1리.곰실 · 호문.곰실.보통골.갈골 · 화기리 · 장수 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=121%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">124번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옥동</b> (38개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 필두 · 상줄동 · 줄포 · 줄포 · 상줄동 · 상줄동 · 내줄리 · 영주시립병원 · 내줄리 · 신전1리 · 신전리.안심리 · 생현리 · 금강주유소 · 홍삼센터앞 · 동부1리 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 지경터경로당 · 두산2리.소미 · 두산2리 · 두산1리 · 전구리 · 옥동</p>
+<p class="desc"><b>옥동 → 영주여객차고지</b> (30개 정류장) — 옥동 · 전구리마을회관 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 동부1리 · 홍삼센터앞 · 금강주유소 · 생현1리 · 신전2리 · 신전1리 · 내줄리 · 영주시립병원 · 내줄리 · 상줄동 · 상줄동 · 줄포 · 줄포 · 상줄동 · 필두 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=124%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">125번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 소백산국립공원(회차)/죽령</b> (37개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 전구리 · 백신1리 · 백신2리 · 창락리 · 창락1리 · 풍기온천 · 수철리 · 희방사역(종점) · 수철 · 수철 · 수철리 · 희방 · 소백산국립공원(회차)/죽령</p>
+<p class="desc"><b>죽령휴게소 → 영주여객차고지</b> (32개 정류장) — 죽령휴게소 · 희방 · 수철리 · 수철 · 수철 · 희방사역(종점) · 수철리 · 풍기온천 · 창락1리 · 창락리 · 백신1리 · 전구리 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=125%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">126번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 삼가리</b> (31개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부3리 · 교촌1리.향교앞 · 임실 · 금계2리 · 금계 · 연풍사 · 욱금리 · 삼가리 · 삼가교입구 · 삼가리</p>
+<p class="desc"><b>삼가리 → 영주여객차고지</b> (33개 정류장) — 삼가리 · 삼가교입구 · 삼가리 · 욱금리 · 연풍사 · 금계 · 금계2리 · 임실 · 금계리 · 백1리 · 금계리 · 교촌1리.향교앞 · 서부3리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=126%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">127번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (49개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부리 · 교촌리 · 한양아파트 · 동양대학교 · 동양대학교 · 풍기인삼시장 · 미곡리 · 안미곡리 · 태장3리 · 태장2리 · 석교2리.돌다리 · 소수서원 · 선비촌 · 청구2리.선돌 · 단곡1리.진막 · 옥대리 · 옥대리 · 은행정 · 노곡1리.두신동 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>북지1리.갓띠 → 영주여객차고지</b> (47개 정류장) — 북지1리.갓띠 · 임곡2리.한밤실 · 곰마 · 숲실 · 소천 · 소천 · 부석면사무소 · 부석중학교 · 노곡1리.두신동 · 은행정 · 옥대리 · 옥대리 · 단곡1리.진막 · 청구2리.선돌 · 선비촌 입구 · 선비촌 · 소수서원 · 순흥 · 석교2리.돌다리 · 태장2리 · 안미곡리 · 미곡리 · 풍기인삼시장 · 동양대학교 · 한양아파트 · 교촌리 · 서부리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=127%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">130번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옹천</b> (34개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 평은삼거리 · 평은리 · 평은 · 새터 · 오운리 · 갈분네.오운2리 · 갈분기도원 · 갈분네.오운2리 · 오운리 · 예고개 · 오운 · 오운 · 오운1리 · 금곡마을 · 운곡보건진료소 · 지곡1리 · 금학사입구 · 산약테마공원 · 옹천 · 옹천</p>
+<p class="links"><a href="https://map.kakao.com/?q=130%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">131번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 천본1리.전진골</b> (17개 정류장) — 영주여객 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 세영체시빌아파트 · 한국국제조리고등학교 · 한일교회 · 둘구비 · 용상1리.배해 · 용상2리 · 용상2리.어위실 · 두월교차로 · 시르미.해멜 · 덕골.두월 · 천본1리.전진골 · 서부름 · 천본1리.전진골</p>
+<p class="desc"><b>천본1리.전진골 → 영주여객차고지</b> (19개 정류장) — 천본1리.전진골 · 서부름 · 천본1리 · 원천 · 본동 · 방골 · 덕골.두월 · 시르미.해멜 · 두월교차로 · 용상2리.어위실 · 용상2리 · 용상1리.배해 · 둘구비 · 한일교회 · 한국국제조리고등학교 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=131%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">152번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 대평리</b> (18개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 아지동 · 오계2리 · 오계1리 · 오계1리 · 단촌리 · 새마 · 대평리</p>
+<p class="desc"><b>대평리 → 영주여객차고지</b> (16개 정류장) — 대평리 · 새마 · 단촌리 · 오계1리 · 오계1리 · 오계2리 · 아지동 · 창진동 · 창진 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=152%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">153번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 점마</b> (35개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 지동1리.재배.못골 · 지동2리 · 지동3리.호방골 · 석교리 · 석교1리 · 순흥 · 소수서원 · 선비촌 · 선비촌 입구 · 선비촌 · 소수서원 · 내죽1리 · 내죽2리 · 배점1리.하평 · 배점2리 · 배점2리 · 덕현 · 점마</p>
+<p class="links"><a href="https://map.kakao.com/?q=153%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">154번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 단곡1리.진막</b> (26개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 남동 · 병산1리 · 병산2리 · 병산3리.젓돌 · 옥대리 · 단곡1리.진막</p>
+<p class="desc"><b>단곡1리.진막 → 영주여객차고지</b> (30개 정류장) — 단곡1리.진막 · 옥대리 · 옥대리 · 옥대리 · 병산3리.젓돌 · 병산2리 · 병산1리 · 남동 · 구구1리 · 사천2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=154%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">155번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (40개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영광고등학교 · 영광고교 · 보름골 · 상망동 · 상망동 · 진우 · 조와리 · 조와동 · 오상입구 · 화천리 · 너운티 · 감곡1리 · 도봉 · 보계1리.광창 · 상석.평촌 · 도탄 · 도탄 · 수사 · 명암정 · 우곡리 · 우곡리 · 부석주유소 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>부석사 → 영주여객차고지</b> (46개 정류장) — 부석사 · 부석사 입구 · 북지1리.갓띠 · 주막거리캠프 · 남대리 경로당 · 남대리 회차지 · 남대리 · 남대리 경로당 · 주막거리캠프 · 임곡2리.한밤실 · 곰마 · 숲실 · 소천 · 소천 · 부석면사무소 · 부석중학교 · 부석주유소 · 우곡리 · 우곡리 · 명암정 · 수사 · 도탄 · 도탄 · 상석.평촌 · 보계1리.광창 · 도봉 · 감곡1리 · 너운티 · 화천리 · 오상입구 · 조와동 · 조와리 · 진우 · 상망동 · 상망동 · 보름골 · 영광고교 · 영광고등학교 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=155%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">200번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 영주여객차고지</b> (18개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 방갓마을 · 아천마을 · 아천마을 · 방갓마을 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=200%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">210번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (36개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 창진동 · 창진동 · 일원리 · 일원리 · 일원리 · 안심1리 · 영주시농업기술센터 · 신전1리 · 신전3리.향산 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 묵리 · 두전1리 · 묵리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>여륵2리.탑골 → 영주여객차고지</b> (26개 정류장) — 여륵2리.탑골 · 여륵2리 · 용산2리 · 용산2리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 신전3리.향산 · 신전1리 · 영주시농업기술센터 · 안심1리 · 일원리 · 일원리 · 일원리 · 창진동 · 창진동 · 창진동 · 창진 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=210%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">220번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 조제리.삼계</b> (21개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 탄산리.원암 · 탄산리.원암 · 샛골 · 분계 · 조제리.삼계</p>
+<p class="desc"><b>멱실 → 영주여객차고지</b> (26개 정류장) — 멱실 · 조제리.삼계 · 금영골 · 조제2리 · 대양리.화방 · 문고개 · 궁터 · 문고개 · 대양리.문고개.궁터 · 대양리.전닷 · 새마을 · 월호리.월곡 · 월호리.황영골 · 월호리 · 적동리삼거리 · 문수역 · 적동1리 · 적동리.장암 · 적동리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=220%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">221번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 소룡2리</b> (29개 정류장) — 영주여객 · 성황타일도기사 · 영주우체국 · 신영주교회 · 꽃동산 · 괴산올갱이 · 현대2차강변타운 · 시민운동장 · 한국폴리텍대학 · 거리마을 · 두전교차로 · 두전3리 · 장수농공단지 · 반구2리.덕암 · 두전 · 반구 · 장수 · 화기리 · 호문.곰실.보통골.갈골 · 호문1리.곰실 · 호문3리 · 호문3리 · 호문3리 · 호문3리.갈골 · 소룡3리.소룡산 · 소룡3리 · 소룡3리 · 소룡리 · 소룡2리</p>
+<p class="desc"><b>소룡2리 → 영주여객차고지</b> (22개 정류장) — 소룡2리 · 소룡리 · 소룡3리 · 호구실 · 토계 · 호문.곰실.보통골.갈골 · 화기리 · 장수 · 반구 · 두전 · 반구2리.덕암 · 장수농공단지 · 두전3리 · 한국폴리텍대학 · 시민운동장앞 · 현대2차강변타운 · 시장순대 · 꽃동산 · 신영주교회건너 · 우체국건너 · 국민건강보험공단 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=221%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">224번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 두산1리</b> (36개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 필두 · 상줄동 · 줄포 · 줄포 · 상줄동 · 상줄동 · 내줄리 · 영주시립병원 · 내줄리 · 신전1리 · 신전리.안심리 · 생현리 · 금강주유소 · 홍삼센터앞 · 동부1리 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 전구리마을회관 · 옥동 · 전구리 · 두산1리</p>
+<p class="desc"><b>두산1리 → 영주여객차고지</b> (33개 정류장) — 두산1리 · 두산2리 · 두산2리.소미 · 지경터경로당 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 동부1리 · 홍삼센터앞 · 금강주유소 · 생현1리 · 신전2리 · 신전1리 · 내줄리 · 내줄리 마을회관 · 영주시립병원 · 내줄리 · 상줄동 · 상줄동 · 줄포 · 줄포 · 상줄동 · 필두 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=224%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">225번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 풍기온천</b> (30개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 전구리 · 백신1리 · 백신2리 · 창락리 · 창락1리 · 풍기온천</p>
+<p class="desc"><b>풍기온천 → 영주여객차고지</b> (25개 정류장) — 풍기온천 · 창락1리 · 창락리 · 백신1리 · 전구리 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=225%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">226번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 삼가리</b> (34개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부3리 · 교촌1리.향교앞 · 금계리 · 백1리 · 금계리 · 임실 · 금계2리 · 금계 · 연풍사 · 욱금리 · 삼가리 · 삼가교입구 · 삼가리</p>
+<p class="desc"><b>삼가리 → 영주여객차고지</b> (30개 정류장) — 삼가리 · 삼가교입구 · 삼가리 · 욱금리 · 연풍사 · 금계 · 금계2리 · 임실 · 교촌1리.향교앞 · 서부3리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=226%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">227번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (56개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부리 · 교촌리 · 한양아파트 · 동양대학교 · 동양대학교 · 풍기인삼시장 · 미곡리 · 안미곡리 · 태장2리 · 석교2리.돌다리 · 소수서원 · 선비촌 · 청구2리.선돌 · 단곡1리.진막 · 옥대리 · 옥대리 · 은행정 · 노곡1리.두신동 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 숲실 · 곰마 · 임곡2리.한밤실 · 주막거리캠프 · 남대리 경로당 · 남대리 회차지 · 남대리 · 남대리 경로당 · 주막거리캠프 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>북지1리.갓띠 → 영주여객차고지</b> (47개 정류장) — 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 부석면사무소 · 부석중학교 · 노곡1리.두신동 · 은행정 · 옥대리 · 옥대리 · 단곡1리.진막 · 청구2리.선돌 · 선비촌 입구 · 선비촌 · 소수서원 · 순흥 · 석교2리.돌다리 · 태장2리 · 태장3리 · 안미곡리 · 미곡리 · 풍기인삼시장 · 동양대학교 · 동양대학교 · 한양아파트 · 교촌리 · 서부리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=227%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">230번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옹천</b> (25개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 새터 · 예고개 · 오운 · 오운 · 오운1리 · 금곡마을 · 운곡보건진료소 · 지곡1리 · 금학사입구 · 산약테마공원 · 옹천</p>
+<p class="links"><a href="https://map.kakao.com/?q=230%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">231번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 덕골.두월</b> (14개 정류장) — 영주여객 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 세영체시빌아파트 · 한국국제조리고등학교 · 한일교회 · 둘구비 · 용상1리.배해 · 용상2리 · 용상2리.어위실 · 두월교차로 · 시르미.해멜 · 덕골.두월</p>
+<p class="desc"><b>덕골.두월 → 영주여객차고지</b> (13개 정류장) — 덕골.두월 · 시르미.해멜 · 두월교차로 · 용상2리.어위실 · 용상2리 · 용상1리.배해 · 둘구비 · 한일교회 · 한국국제조리고등학교 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=231%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">232번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 상운</b> (30개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 웃무리마을 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 석포 · 번개 · 석포1리.번개 · 석포1리 · 석포1리 · 소바우 · 지동1리 · 지동1리 · 설매.큰마 · 설매 · 새마 · 청현-청고개 · 상운</p>
+<p class="desc"><b>상운 → 영주여객차고지</b> (29개 정류장) — 상운 · 청현-청고개 · 새마 · 설매 · 설매.큰마 · 지동1리 · 지동1리 · 소바우 · 석포1리 · 석포1리 · 석포1리.번개 · 번개 · 석포 · 석포2리.야곡 · 이산초등학교 · 석포 · 원리 · 이산면사무소 · 원리 · 원리 · 관음사삼거리 · 웃무리마을 · 경일아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=232%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">252번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 대평리</b> (18개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 아지동 · 오계2리 · 오계1리 · 오계1리 · 단촌리 · 새마 · 대평리</p>
+<p class="desc"><b>대평리 → 영주여객차고지</b> (15개 정류장) — 대평리 · 새마 · 단촌리 · 오계1리 · 오계1리 · 안심1리 · 영주시농업기술센터 · 내줄 · 농공단지입구 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=252%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">253번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 청구2리</b> (27개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 지동1리.재배.못골 · 지동2리 · 지동3리.호방골 · 석교리 · 석교1리 · 순흥 · 소수서원 · 선비촌 · 청구2리.선돌 · 청구2리</p>
+<p class="desc"><b>청구2리 → 영주여객차고지</b> (28개 정류장) — 청구2리 · 청구2리.선돌 · 선비촌 입구 · 선비촌 · 소수서원 · 석교1리 · 석교리 · 지동3리.호방골 · 지동2리 · 지동1리.재배.못골 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=253%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">254번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 좌석</b> (33개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 남동 · 병산1리 · 병산2리 · 병산3리.젓돌 · 옥대리 · 옥대리 · 옥대리 · 옥대리 · 옥대3리.금대 · 옥대4리.모산 · 독점 · 조재기 · 좌석</p>
+<p class="desc"><b>좌석 → 영주여객차고지</b> (35개 정류장) — 좌석 · 조재기 · 독점 · 옥대4리.모산 · 옥대3리.금대 · 옥대리 · 옥대리 · 옥대리 · 옥대리 · 병산3리.젓돌 · 병산2리 · 병산1리 · 남동 · 구구1리 · 사천2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=254%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">255번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (41개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영광고등학교 · 영광고교 · 보름골 · 상망동 · 상망동 · 진우 · 조와리 · 조와동 · 오상입구 · 화천리 · 너운티 · 감곡1리 · 도봉 · 보계1리.광창 · 상석.평촌 · 도탄 · 도탄 · 수사 · 명암정 · 우곡리 · 우곡리 · 부석주유소 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 북지1리 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>부석사 → 영주여객차고지</b> (38개 정류장) — 부석사 · 부석사 입구 · 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 부석면사무소 · 부석중학교 · 부석주유소 · 우곡리 · 우곡리 · 명암정 · 수사 · 도탄 · 도탄 · 상석.평촌 · 보계1리.광창 · 도봉 · 감곡1리 · 너운티 · 화천리 · 오상입구 · 조와동 · 조와리 · 진우 · 상망동 · 상망동 · 보름골 · 영광고교 · 영광고등학교 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=255%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 영주여객차고지</b> (38개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 신천2리.새해 · 운문리 · 운문리 · 새뱅이삼거리 · 신방 · 만방2리 · 신방 · 새뱅이삼거리 · 운문리 · 운문리 · 운문1리 · 운문1리 · 만방리 · 만방 · 운문2리 · 초계골 · 적동2리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=300%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">310번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 영주여객차고지</b> (29개 정류장) — 영주여객 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 세영체시빌아파트 · 한국국제조리고등학교 · 한일교회 · 둘구비 · 용상1리.배해 · 용상2리 · 용상2리.어위실 · 두월교차로 · 두월2리.해맬 · 돌고개 · 두월2리.해맬 · 시르미.해멜 · 덕골.두월 · 시르미.해멜 · 두월교차로 · 용상2리.어위실 · 용상2리 · 용상1리.배해 · 둘구비 · 한일교회 · 한국국제조리고등학교 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=310%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">324번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 두산1리</b> (37개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 필두 · 상줄동 · 줄포 · 줄포 · 상줄동 · 상줄동 · 내줄리 · 영주시립병원 · 내줄리 마을회관 · 내줄리 · 신전1리 · 신전리.안심리 · 생현리 · 금강주유소 · 홍삼센터앞 · 동부1리 · 소백산약국 · 풍기역 · 풍기인삼시장 · 풍기역앞 · 소백목욕탕 · 소방파출소 · 전구리마을회관 · 옥동 · 전구리 · 두산1리</p>
+<p class="desc"><b>두산1리 → 영주여객차고지</b> (32개 정류장) — 두산1리 · 두산2리 · 두산2리.소미 · 지경터경로당 · 백리 · 소방파출소 · 소벡목욕탕 · (구)읍사무소 · 동부1리 · 홍삼센터앞 · 금강주유소 · 생현1리 · 신전2리 · 신전1리 · 내줄리 · 영주시립병원 · 내줄리 · 상줄동 · 상줄동 · 줄포 · 줄포 · 상줄동 · 필두 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=324%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">327번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (49개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전리.안심리 · 생현리 · 농공단지 · 봉현사거리 · 풍기관광호텔 · 소백산약국 · 풍기역 · 서부리 · 서부리 · 교촌리 · 한양아파트 · 동양대학교 · 동양대학교 · 풍기인삼시장 · 미곡리 · 안미곡리 · 태장2리 · 석교2리.돌다리 · 소수서원 · 선비촌 · 청구2리.선돌 · 단곡1리.진막 · 옥대리 · 옥대리 · 은행정 · 노곡1리.두신동 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 북지1리 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>북지1리.갓띠 → 영주여객차고지</b> (45개 정류장) — 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 부석면사무소 · 부석중학교 · 노곡1리.두신동 · 은행정 · 옥대리 · 옥대리 · 단곡1리.진막 · 청구2리.선돌 · 선비촌 입구 · 선비촌 · 소수서원 · 순흥 · 석교2리.돌다리 · 태장2리 · 안미곡리 · 미곡리 · 풍기인삼시장 · 동양대학교 · 한양아파트 · 교촌리 · 서부리 · 서부리 · 풍기인삼시장 · 풍기역앞 · (구)읍사무소 · 남원대교 앞 · 봉현사거리 · 농공단지 · 생현1리 · 신전2리 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=327%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">330번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 월전리</b> (27개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 평은삼거리 · 평은리 · 평은면사무소 · 새뱅이삼거리 · 신방 · 만방2리 · 신방 · 새뱅이삼거리 · 평은정류장 · 물문화관 · 미림 · 용혈1리 · 월전리</p>
+<p class="desc"><b>월전리 → 영주여객차고지</b> (28개 정류장) — 월전리 · 용혈1리 · 미림 · 물문화관 · 금강이주단지 · 금강이주단지 · 동호이주단지 · 평은정류장 · 새뱅이삼거리 · 평은면사무소 · 평은삼거리 · 평은리 · 평은 · 운문리 · 운문1리 · 운문1리 · 만방리 · 만방 · 운문2리 · 초계골 · 적동2리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=330%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">331번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 천본1리.전진골</b> (17개 정류장) — 영주여객 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 세영체시빌아파트 · 한국국제조리고등학교 · 한일교회 · 둘구비 · 용상1리.배해 · 용상2리 · 용상2리.어위실 · 두월교차로 · 시르미.해멜 · 덕골.두월 · 천본1리.전진골 · 서부름 · 천본1리.전진골</p>
+<p class="desc"><b>천본1리.전진골 → 영주여객차고지</b> (16개 정류장) — 천본1리.전진골 · 서부름 · 천본1리.전진골 · 덕골.두월 · 시르미.해멜 · 두월교차로 · 용상2리.어위실 · 용상2리 · 용상1리.배해 · 둘구비 · 한일교회 · 한국국제조리고등학교 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=331%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">332번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 내림1리</b> (27개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 웃무리마을 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 석포 · 신암3리.미륵당 · 신암3리 · 신암1리.어름골 · 신암2리 · 신암2리 · 번개 · 석포 · 내림2리.안수구리 · 내림1리</p>
+<p class="links"><a href="https://map.kakao.com/?q=332%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">352번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 대평리</b> (17개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 농공단지입구 · 신전1리 · 영주시농업기술센터 · 안심1리 · 오계1리 · 오계1리 · 단촌리 · 새마 · 대평리</p>
+<p class="desc"><b>대평리 → 영주여객차고지</b> (16개 정류장) — 대평리 · 새마 · 단촌리 · 오계1리 · 오계1리 · 오계2리 · 아지동 · 창진동 · 창진 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=352%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">353번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 선비촌</b> (25개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 지동1리.재배.못골 · 지동2리 · 지동3리.호방골 · 석교리 · 석교1리 · 순흥 · 소수서원 · 선비촌</p>
+<p class="links"><a href="https://map.kakao.com/?q=353%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">354번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옥대리</b> (27개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 남동 · 병산1리 · 병산2리 · 병산3리.젓돌 · 옥대리 · 옥대리 · 옥대리</p>
+<p class="desc"><b>선비촌 입구 → 영주여객차고지</b> (26개 정류장) — 선비촌 입구 · 선비촌 · 소수서원 · 석교1리 · 석교리 · 지동3리.호방골 · 지동2리 · 지동1리.재배.못골 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="desc"><b>옥대리 → 영주여객차고지</b> (39개 정류장) — 옥대리 · 옥대리 · 옥대리 · 병산3리.젓돌 · 병산2리 · 병산1리 · 남동 · 구구1리 · 사천2리 · 구구2리 · 구두둘 · 구구3리 · 구두둘 · 구구2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 동원2리 · 동원1리.구미 · 단산.오상 · 동원1리.구미 · 동원2리 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=354%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">355번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 부석사</b> (45개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 구구1리 · 보계2리.오룡동 · 보계2리.모치 · 제궁마 · 보계1리.광창 · 보계1리.뿔바우 · 도탄 · 도탄 · 수사 · 명암정 · 우곡리 · 우곡리 · 부석주유소 · 부석중학교 · 부석면사무소 · 소천 · 소천 · 소천6리.탑평 · 임곡2리 · 북지1리.갓띠 · 부석사 탐방지원센터 · 부석사</p>
+<p class="desc"><b>부석사 → 영주여객차고지</b> (38개 정류장) — 부석사 · 부석사 입구 · 북지1리.갓띠 · 임곡2리 · 소천6리.탑평 · 소천 · 부석면사무소 · 부석중학교 · 부석주유소 · 우곡리 · 우곡리 · 명암정 · 수사 · 도탄 · 도탄 · 상석.평촌 · 보계1리.광창 · 도봉 · 감곡1리 · 너운티 · 화천리 · 오상입구 · 조와동 · 조와리 · 진우 · 상망동 · 상망동 · 보름골 · 영광고교 · 영광고등학교 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=355%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">410번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (27개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전3리.향산 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>여륵2리.탑골 → 영주여객차고지</b> (20개 정류장) — 여륵2리.탑골 · 여륵2리 · 용산2리 · 용산2리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 신전3리.향산 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=410%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">420번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 조제리.삼계</b> (22개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 새마을 · 대양리.전닷 · 대양리.문고개.궁터 · 대양리.화방 · 금영골 · 조제리.삼계</p>
+<p class="desc"><b>분계 → 영주여객차고지</b> (20개 정류장) — 분계 · 샛골 · 탄산리.원암 · 탄산리.원암 · 월호 · 월호리.월곡 · 월호리.황영골 · 월호리 · 적동리삼거리 · 문수역 · 적동1리 · 적동리.장암 · 적동리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=420%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">430번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 산약테마공원</b> (29개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 새터 · 오운리 · 갈분네.오운2리 · 갈분기도원 · 갈분네.오운2리 · 오운리 · 예고개 · 오운 · 오운 · 오운1리 · 금곡마을 · 운곡보건진료소 · 지곡1리 · 금학사입구 · 산약테마공원</p>
+<p class="links"><a href="https://map.kakao.com/?q=430%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">431번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 본동</b> (16개 정류장) — 영주여객 · 시민교회앞 · 휴천1동주민센터 · 영주중학교 · 세영체시빌아파트 · 한국국제조리고등학교 · 한일교회 · 둘구비 · 용상1리.배해 · 용상2리 · 용상2리.어위실 · 두월교차로 · 시르미.해멜 · 덕골.두월 · 방골 · 본동</p>
+<p class="desc"><b>원천 → 영주여객차고지</b> (19개 정류장) — 원천 · 천본1리 · 서부름 · 천본1리.전진골 · 서부름 · 천본1리.전진골 · 덕골.두월 · 시르미.해멜 · 두월교차로 · 용상2리.어위실 · 용상2리 · 용상1리.배해 · 둘구비 · 한일교회 · 한국국제조리고등학교 · 세영첼시빌아파트 · 영주중학교 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=431%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">432번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 선돌</b> (24개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 웃무리마을 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 석포 · 번개 · 석포1리.번개 · 지동3리.장수골 · 지동2리 · 지동2리 · 선돌</p>
+<p class="desc"><b>선돌 → 영주여객차고지</b> (23개 정류장) — 선돌 · 지동2리 · 지동2리 · 지동3리.장수골 · 석포1리.번개 · 번개 · 석포 · 석포2리.야곡 · 이산초등학교 · 석포 · 원리 · 이산면사무소 · 원리 · 원리 · 관음사삼거리 · 웃무리마을 · 경일아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=432%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">454번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옥대리</b> (32개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 구구2리 · 구두둘 · 구구3리 · 구두둘 · 구구2리 · 사천2리 · 남동 · 병산1리 · 병산2리 · 병산3리.젓돌 · 옥대리 · 옥대리 · 옥대리</p>
+<p class="desc"><b>옥대리 → 영주여객차고지</b> (29개 정류장) — 옥대리 · 옥대리 · 옥대리 · 병산3리.젓돌 · 병산2리 · 병산1리 · 남동 · 구구1리 · 사천2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=454%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">455번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 용암</b> (44개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 구구1리 · 보계2리.오룡동 · 보계2리.모치 · 제궁마 · 보계1리.광창 · 보계1리.뿔바우 · 도탄 · 도탄 · 수사 · 명암정 · 우곡리 · 우곡리 · 부석주유소 · 부석중학교 · 부석면사무소 · 소천 · 용암1리.망감 · 새두들 · 용암1리 · 화감 · 용암</p>
+<p class="desc"><b>용암 → 영주여객차고지</b> (42개 정류장) — 용암 · 화감 · 용암1리 · 새두들 · 용암1리.망감 · 소천 · 부석면사무소 · 부석중학교 · 부석주유소 · 우곡리 · 우곡리 · 명암정 · 수사 · 도탄 · 도탄 · 보계1리.뿔바우 · 보계1리.광창 · 제궁마 · 보계2리.모치 · 보계2리.오룡동 · 구구1리 · 사천2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=455%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">510번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (36개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 창진동 · 창진동 · 일원리 · 일원리 · 일원리 · 안심1리 · 영주시농업기술센터 · 신전1리 · 신전3리.향산 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 묵리 · 두전1리 · 묵리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>여륵2리.탑골 → 영주여객차고지</b> (26개 정류장) — 여륵2리.탑골 · 여륵2리 · 용산2리 · 용산2리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 신전3리.향산 · 신전1리 · 영주시농업기술센터 · 안심1리 · 일원리 · 일원리 · 일원리 · 창진동 · 창진동 · 창진동 · 창진 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=510%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">520번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 멱실</b> (27개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 권선밭 · 권선리 · 월호리.동산골 · 월호리.황영골 · 월호리.월곡 · 월호 · 새마을 · 대양리.전닷 · 대양리.문고개.궁터 · 대양리.화방 · 금영골 · 조제리.삼계 · 분계 · 멱실</p>
+<p class="desc"><b>멱실 → 영주여객차고지</b> (21개 정류장) — 멱실 · 분계 · 샛골 · 탄산리.원암 · 탄산리.원암 · 월호 · 월호리.월곡 · 월호리.황영골 · 월호리 · 적동리삼거리 · 문수역 · 적동1리 · 적동리.장암 · 적동리 · 조암동 · 대영중.고 · 영동삼거리 · 남산초등학교건너 · 해표사료앞 · 시민교회 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=520%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">532번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 지동1리</b> (31개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 웃무리마을 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 내림2리.안수구리 · 내림1리 · 내림2리.안수구리 · 석포 · 번개 · 석포1리.번개 · 석포1리 · 석포1리 · 돌고개 · 두월2리.해맬 · 돌고개 · 소바우 · 지동1리 · 지동1리</p>
+<p class="desc"><b>지동1리 → 영주여객차고지</b> (24개 정류장) — 지동1리 · 지동1리 · 소바우 · 석포1리 · 석포1리 · 석포1리.번개 · 번개 · 석포 · 석포2리.야곡 · 이산초등학교 · 석포 · 원리 · 이산면사무소 · 원리 · 원리 · 관음사삼거리 · 웃무리마을 · 경일아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=532%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">533번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 봉화공용터미널</b> (36개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영주고추시장 · 단운 · 다미안의원 · 못골마을 · 삽제 · 삽제주유소 · 문단1리.사암 · 문단1리 · 신암리 · 배진기 · 원구 · 문단리.동산목 · 동산목 · 도촌리.사령당 · 도촌초등학교 · 율리 · 적덕2리 · 소지골 · 적덕리 · 해저1리.바래미 · 해저 · 해저1리 · 소란상회 · 봉화역 · 해저리 · 봉화군청 · 봉화공용터미널</p>
+<p class="desc"><b>봉화공용터미널 → 영주여객차고지</b> (34개 정류장) — 봉화공용터미널 · 삼양홈마트 · 해저리 · 봉화역 · 소란상회 · 해저1리 · 해저1리.바래미 · 적덕리 · 소지골 · 적덕2리 · 율리 · 도촌초등학교 · 사령당 · 동산목 · 문단리.동산목 · 원구 · 배진기 · 신암리 · 문단1리 · 문단1리 · 삽제 · 삽제 · 못골마을 · 다미안의원 · 단운 · 영주고추시장 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=533%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">550번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 영주여객차고지</b> (76개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · SK주유소앞 · 상망육교 · 영광고등학교 · 영광고교 · 보름골 · 상망동 · 상망동 · 진우 · 조와리 · 조와동 · 오상입구 · 화천리 · 너운티 · 감곡1리 · 도봉 · 보계1리.광창 · 상석.평촌 · 도탄 · 도탄 · 수사 · 명암정 · 우곡리 · 우곡리 · 부석주유소 · 부석중학교 · 부석면사무소 · 소천 · 용암1리.망감 · 새두들 · 용암1리 · 화감 · 용암 · 화감 · 용암1리 · 새두들 · 용암1리.망감 · 소천 · 부석면사무소 · 부석중학교 · 부석주유소 · 우곡리 · 우곡리 · 명암정 · 수사 · 도탄 · 도탄 · 상석.평촌 · 보계1리.광창 · 도봉 · 감곡1리 · 너운티 · 화천리 · 오상입구 · 조와동 · 조와리 · 진우 · 상망동 · 상망동 · 보름골 · 영광고교 · 영광고등학교 · 상망육교 · 장미마을아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=550%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">554번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 옥대리</b> (32개 정류장) — 영주여객 · 경북약국 · 중앙시장 · 아랫귀내 · 웃귀내 · 고현동 · 고현동 · 아지동 · 판타시온리조트 · 동촌리 · 동촌리 · 동촌1리.피끝 · 동촌1리 · 영주관광 · 동원2리 · 동원1리.구미 · 단산.오상 · 동원1리.구미 · 동원2리 · 동촌.피끝 · 동촌.조개섬 · 지동리 · 사천1리 · 사천리 · 사천2리 · 남동 · 병산1리 · 병산2리 · 병산3리.젓돌 · 옥대리 · 옥대리 · 옥대리</p>
+<p class="desc"><b>병산3리.젓돌 → 영주여객차고지</b> (26개 정류장) — 병산3리.젓돌 · 병산2리 · 병산1리 · 남동 · 구구1리 · 사천2리 · 사천리 · 사천1리 · 지동리 · 동촌.조개섬 · 동촌.피끝 · 영주관광 · 동촌1리 · 동촌1리.피끝 · 동촌리 · 동촌리 · 판타시온리조트 · 아지동 · 고현동 · 고현동 · 윗귀내 · 아랫귀내 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=554%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">610번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (22개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고등학교 · 영주종합터미널(읍면노선) · 영주종합터미널 · 농공단지입구 · 신전1리 · 신전1리 · 신전3리.향산 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>여륵2리.탑골 → 영주여객차고지</b> (25개 정류장) — 여륵2리.탑골 · 여륵2리 · 용산2리 · 용산2리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 신전3리.향산 · 신전1리 · 내줄 · 농공단지입구 · 영주종합터미널(읍면노선) · 영주종합터미널 · 제일고등학교앞 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=610%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">620번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 조제리.삼계</b> (27개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 새마을 · 대양리.전닷 · 대양리.문고개.궁터 · 문고개 · 궁터 · 문고개 · 대양리.문고개.궁터 · 대양리.화방 · 조제2리 · 금영골 · 조제리.삼계</p>
+<p class="links"><a href="https://map.kakao.com/?q=620%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">630번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 월전리</b> (23개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동2리 · 초계골 · 운문2리 · 만방 · 만방리 · 운문1리 · 운문1리 · 평은면사무소 · 평은정류장 · 금강이주단지 · 금강이주단지 · 동호이주단지 · 물문화관 · 미림 · 용혈1리 · 월전리</p>
+<p class="links"><a href="https://map.kakao.com/?q=630%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">632번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 봉화공용터미널</b> (28개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 웃무리마을 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 석포 · 번개 · 석포1리.번개 · 지동3리.장수골 · 지동2리 · 지동2리 · 선돌 · 봉래마을 · KG하이빌 · KT봉화지점 · 봉화공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=632%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">710번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 여륵2리.탑골</b> (31개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 영주시의회 · 제일교회 · 영광중학교 · 영주여자중학교 · 제일고후문 · 시영아파트.청하요양병원 · 창진 · 창진동 · 창진동 · 창진동 · 일원리 · 일원리 · 일원리 · 안심1리 · 영주시농업기술센터 · 신전1리 · 신전3리.향산 · 봉암리 · 봉암리 · 용산1리 · 용산리 · 묵리 · 두전1리 · 묵리 · 용산2리 · 용산2리 · 여륵2리 · 여륵2리.탑골</p>
+<p class="desc"><b>여륵2리.탑골 → 영주여객차고지</b> (31개 정류장) — 여륵2리.탑골 · 여륵2리 · 용산2리 · 용산2리 · 용산리 · 용산1리 · 봉암리 · 봉암리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 생현2리 · 신전3리.향산 · 신전1리 · 영주시농업기술센터 · 안심1리 · 일원리 · 일원리 · 일원리 · 창진동 · 창진동 · 창진동 · 창진 · 시영아파트.청하요양병원 · 제일고후문 · 서부주유소 · 롯데시네마 · 소백산약국 · 아디다스 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=710%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">720번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 멱실</b> (24개 정류장) — 영주여객 · 시민교회앞 · 샛빛학원 · 남산초등학교 · 영동삼거리 · 대영중.고앞 · 파머스마켓 · 적동리 · 적동리.장암 · 적동1리 · 문수역 · 적동리삼거리 · 월호리 · 월호리.황영골 · 월호리.월곡 · 월호 · 새마을 · 대양리.전닷 · 대양리.문고개.궁터 · 대양리.화방 · 금영골 · 조제리.삼계 · 분계 · 멱실</p>
+<p class="links"><a href="https://map.kakao.com/?q=720%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">732번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 신암2리</b> (25개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 덕산빌라 · 영주고등학교 · 용암대 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 내림2리.안수구리 · 내림1리 · 내림2리.안수구리 · 석포 · 번개 · 신암2리</p>
+<p class="desc"><b>신암2리 → 영주여객차고지</b> (21개 정류장) — 신암2리 · 신암1리.어름골 · 신암3리 · 신암3리.미륵당 · 석포 · 석포2리.야곡 · 이산초등학교 · 석포 · 원리 · 이산면사무소 · 원리 · 원리 · 관음사삼거리 · 웃무리마을 · 경일아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=732%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">832번 <span class="meta">시내버스</span></p>
+<p class="desc"><b>영주여객 → 선돌</b> (29개 정류장) — 영주여객 · 상가시장앞 · 경북약국 · 상망동주민센터앞 · 동산교회건너 · 한우리동물병원 · 대승공구철물 · 경일아파트건너 · 덕산빌라 · 영주고등학교 · 용암대 · 관음사삼거리 · 원리 · 원리 · 이산면사무소 · 원리 · 석포 · 이산초등학교 · 석포2리.야곡 · 내림2리.안수구리 · 내림1리 · 내림2리.안수구리 · 석포 · 번개 · 석포1리.번개 · 지동3리.장수골 · 지동2리 · 지동2리 · 선돌</p>
+<p class="desc"><b>선돌 → 영주여객차고지</b> (26개 정류장) — 선돌 · 지동2리 · 지동2리 · 지동3리.장수골 · 석포1리.번개 · 번개 · 석포 · 내림2리.안수구리 · 내림1리 · 내림2리.안수구리 · 석포2리.야곡 · 이산초등학교 · 석포 · 원리 · 이산면사무소 · 원리 · 원리 · 관음사삼거리 · 웃무리마을 · 경일아파트 · 삼일주유소 · 동산교회 · 상망동주민센터앞 · 백마가구사앞 · 장춘당약국 · 영주여객차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=832%EB%B2%88%EB%B2%84%EC%8A%A4%20%EC%98%81%EC%A3%BC" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<h2>영주종합터미널 (고속·시외) 출발 시외·고속버스 21개 노선</h2>
+<p class="note">고속(서울경부)과 시외버스가 같은 건물에서 출발합니다. 고속은 코버스, 시외는 버스타고·티머니GO에서 예매합니다. 터미널 앞 정류장(영주종합터미널)에서 1·2·28·110·124·125번 등 시내·읍면 버스로 갈아탈 수 있고, 영주역(KTX-이음)까지는 시내버스로 약 15분·택시 10분 거리입니다.</p>
+<p class="desc">영주종합터미널 (고속·시외) — 경북 영주시 대학로 352 (가흥동) · 054-631-1006</p>
+<p class="meta">고속 1 · 시외 19 · 공항 1</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>요금</th><th>소요</th><th>출발 시각</th><th>편수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">서울경부(강남)</span></td><td class="cell">23,200원</td><td class="cell">약 2시간 30분</td><td class="cell"><span class="nw">07:00 (우등 23,200원)</span> · <span class="nw">08:00 (우등 23,200원)</span> · <span class="nw">09:00 (우등 23,200원)</span> · <span class="nw">10:10 (우등 23,200원)</span> · <span class="nw">11:30 (우등 23,200원)</span> · <span class="nw">12:50 (우등 23,200원)</span> · <span class="nw">13:40 (우등 23,200원)</span> · <span class="nw">14:40 (우등 23,200원)</span> · <span class="nw">16:00 (우등 23,200원)</span> · <span class="nw">17:20 (우등 23,200원)</span> · <span class="nw">18:10 (우등 23,200원)</span> · <span class="nw">19:10 (우등 23,200원)</span> · <span class="nw">20:30 (우등 23,200원)</span></td><td class="cell"><span class="nw">13회</span></td><td class="cell">영주종합터미널 출발 · 하루 13편 · 약 2시간 30분 · 우등 23,200원(2026.11.24 코버스 조회 기준)</td></tr>
+<tr><td class="cell"><span class="nw">동대구</span></td><td class="cell">16,900원</td><td class="cell">약 1시간 50분</td><td class="cell"><span class="nw">06:40</span> · <span class="nw">07:25</span> · <span class="nw">08:15</span> · <span class="nw">09:00</span> · <span class="nw">09:50</span> · <span class="nw">10:35</span> · <span class="nw">11:25</span> · <span class="nw">12:10</span> · <span class="nw">13:00</span> · <span class="nw">13:45</span> · <span class="nw">14:35</span> · <span class="nw">15:20</span> · <span class="nw">16:05</span> · <span class="nw">16:50</span> · <span class="nw">17:35</span> · <span class="nw">18:20</span> · <span class="nw">19:05</span> · <span class="nw">19:50</span> · <span class="nw">20:35</span> · <span class="nw">21:20</span></td><td class="cell"><span class="nw">20회</span></td><td class="cell">영주종합터미널 출발 · 하루 20편 · 약 1시간 50분 · 우등 16,900원</td></tr>
+<tr><td class="cell"><span class="nw">동서울</span></td><td class="cell">23,700~26,200원</td><td class="cell">약 2시간 30분</td><td class="cell"><span class="nw">06:10</span> · <span class="nw">07:30</span> · <span class="nw">09:35</span> · <span class="nw">10:15</span> · <span class="nw">10:30</span> · <span class="nw">11:50</span> · <span class="nw">13:30</span> · <span class="nw">15:40</span> · <span class="nw">16:20</span> · <span class="nw">16:55</span> · <span class="nw">18:00</span> · <span class="nw">19:00</span> · <span class="nw">20:20</span> · <span class="nw">21:10</span> · <span class="nw">22:00</span></td><td class="cell"><span class="nw">15회</span></td><td class="cell">영주종합터미널 출발 · 평일 12회·토·일 15회 · 약 2시간 30분 · 우등 23,700원(22:00 심야 26,200원)</td></tr>
+<tr><td class="cell"><span class="nw">부산동부(노포)</span></td><td class="cell">31,100원</td><td class="cell">약 3시간 10분</td><td class="cell"><span class="nw">07:30</span> · <span class="nw">09:50</span> · <span class="nw">12:20</span> · <span class="nw">12:35</span> · <span class="nw">17:00</span> · <span class="nw">17:30</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">영주종합터미널 출발 · 하루 3~6회 · 약 3시간 10분 · 우등 31,100원</td></tr>
+<tr><td class="cell"><span class="nw">안동</span></td><td class="cell">7,800원</td><td class="cell">약 40분</td><td class="cell"><span class="nw">07:10 (첫차)</span> · <span class="nw">18:50 (막차)</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">영주종합터미널 출발 · 하루 13회(조회처에 따라 1편만 표시되는 경우 있음) · 약 40분~1시간 10분 · 7,800원</td></tr>
+<tr><td class="cell"><span class="nw">인천</span></td><td class="cell">28,000원</td><td class="cell">약 3시간 20분</td><td class="cell"><span class="nw">07:20</span> · <span class="nw">09:40</span> · <span class="nw">11:10</span> · <span class="nw">13:10</span> · <span class="nw">14:20</span> · <span class="nw">15:30</span> · <span class="nw">17:50</span> · <span class="nw">19:00</span> · <span class="nw">20:10</span></td><td class="cell"><span class="nw">9회</span></td><td class="cell">영주종합터미널 출발 · 하루 9회 · 약 3시간 20분 · 28,000원</td></tr>
+<tr><td class="cell"><span class="nw">안산</span></td><td class="cell">-</td><td class="cell">약 3시간 10분</td><td class="cell"><span class="nw">07:20</span> · <span class="nw">09:40</span> · <span class="nw">11:10</span> · <span class="nw">13:10</span> · <span class="nw">14:20</span> · <span class="nw">15:30</span> · <span class="nw">17:50</span> · <span class="nw">19:00</span> · <span class="nw">20:10</span></td><td class="cell"><span class="nw">9회</span></td><td class="cell">영주종합터미널 출발 · 하루 9회 · 인천행과 같은 차량이 안산을 먼저 들릅니다</td></tr>
+<tr><td class="cell"><span class="nw">수원</span></td><td class="cell">-</td><td class="cell">약 3시간</td><td class="cell"><span class="nw">07:50</span> · <span class="nw">10:10</span> · <span class="nw">11:20</span> · <span class="nw">12:30</span> · <span class="nw">14:50</span> · <span class="nw">16:00</span> · <span class="nw">18:20</span> · <span class="nw">19:30</span> · <span class="nw">20:40</span></td><td class="cell"><span class="nw">9회</span></td><td class="cell">영주종합터미널 출발 · 하루 9회 · 약 3시간 · 요금은 예매처 확인</td></tr>
+<tr><td class="cell"><span class="nw">인천공항 T1</span></td><td class="cell">44,500원</td><td class="cell">약 3시간 30분</td><td class="cell"><span class="nw">06:45 (1회)</span> · <span class="nw">12:15 (2회)</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">영주종합터미널 출발 · 하루 2회 · 약 3시간 30분 · 44,500원 · T2도 같은 차량에서 정차</td></tr>
+<tr><td class="cell"><span class="nw">대전복합</span></td><td class="cell">-</td><td class="cell">약 2시간 40분</td><td class="cell"><span class="nw">07:10</span> · <span class="nw">12:10</span> · <span class="nw">15:10</span></td><td class="cell"><span class="nw">3회</span></td><td class="cell">영주종합터미널 출발 · 하루 3회 · 약 2시간 40분 · 요금은 예매처 확인</td></tr>
+<tr><td class="cell"><span class="nw">대구북부</span></td><td class="cell">12,000원</td><td class="cell">약 1시간 30분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">13:30</span> · <span class="nw">18:00</span></td><td class="cell"><span class="nw">3회</span></td><td class="cell">영주종합터미널 출발 · 하루 3회 · 약 1시간 30분 · 일반 12,000원</td></tr>
+<tr><td class="cell"><span class="nw">구미</span></td><td class="cell">-</td><td class="cell">약 2시간</td><td class="cell"><span class="nw">08:00</span> · <span class="nw">09:45</span> · <span class="nw">12:45</span> · <span class="nw">14:45</span> · <span class="nw">16:45</span> · <span class="nw">18:50</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">영주종합터미널 출발 · 하루 6회 · 구미공단·구미종합터미널 순서로 정차 · 약 2시간</td></tr>
+<tr><td class="cell"><span class="nw">포항</span></td><td class="cell">27,000원</td><td class="cell">약 3시간</td><td class="cell"><span class="nw">07:20</span> · <span class="nw">09:40</span> · <span class="nw">11:20</span> · <span class="nw">15:30</span> · <span class="nw">19:10</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">영주종합터미널 출발 · 하루 5회 · 약 3시간 · 27,000원</td></tr>
+<tr><td class="cell"><span class="nw">울진</span></td><td class="cell">18,200원</td><td class="cell">약 1시간 40분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">10:50</span> · <span class="nw">12:55</span> · <span class="nw">18:00</span> · <span class="nw">19:20</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">영주종합터미널 출발 · 하루 5회 · 약 1시간 40분 · 18,200원</td></tr>
+<tr><td class="cell"><span class="nw">원주</span></td><td class="cell">-</td><td class="cell">약 2시간 30분</td><td class="cell"><span class="nw">08:55</span> · <span class="nw">09:55</span> · <span class="nw">13:50</span> · <span class="nw">15:15</span> · <span class="nw">18:15</span> · <span class="nw">20:25</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">영주종합터미널 출발 · 하루 6회 · 제천·치악 경유 · 약 2시간 30분</td></tr>
+<tr><td class="cell"><span class="nw">성남</span></td><td class="cell">-</td><td class="cell">약 3시간</td><td class="cell"><span class="nw">08:30</span> · <span class="nw">15:00</span> · <span class="nw">17:00</span></td><td class="cell"><span class="nw">3회</span></td><td class="cell">영주종합터미널 출발 · 하루 3회 · 약 3시간</td></tr>
+<tr><td class="cell"><span class="nw">부천·안양</span></td><td class="cell">-</td><td class="cell">약 3시간 30분</td><td class="cell"><span class="nw">08:10</span> · <span class="nw">15:50</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">영주종합터미널 출발 · 하루 2회 · 안양호계·안양·부천 순서로 정차</td></tr>
+<tr><td class="cell"><span class="nw">제천</span></td><td class="cell">-</td><td class="cell">약 1시간 10분</td><td class="cell"><span class="nw">17:50</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">영주종합터미널 출발 · 하루 1회 · 약 1시간 10분 · 제천행은 KTX-이음(25분)이 더 잦습니다</td></tr>
+<tr><td class="cell"><span class="nw">봉화·춘양</span></td><td class="cell">-</td><td class="cell">약 1시간</td><td class="cell"><span class="nw">10:45</span> · <span class="nw">15:30</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">영주종합터미널 출발 · 하루 2회 · 봉화공용정류장·법전·춘양 순서로 정차</td></tr>
+<tr><td class="cell"><span class="nw">예천</span></td><td class="cell">-</td><td class="cell">약 50분</td><td class="cell"><span class="nw">07:30</span> · <span class="nw">17:30</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">영주종합터미널 출발 · 하루 2회 · 약 50분</td></tr>
+<tr><td class="cell"><span class="nw">경북도청</span></td><td class="cell">-</td><td class="cell">약 1시간 20분</td><td class="cell"><span class="nw">07:30</span> · <span class="nw">17:30</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">영주종합터미널 출발 · 하루 2회 · 예천 경유 · 약 1시간 20분</td></tr>
+</tbody></table></div>
+<h2>기차역 3곳</h2>
+<p class="note">코레일 시간표 2026-11-01 기준 · 첫차·막차는 평일 기준</p>
+<ul class="list">
+<li>
+<p class="nm">영주역</p>
+<p class="meta">중앙선 (KTX-이음 · ITX-마음 · 무궁화) · 영동선 · 경북선 · 영주시 선비로 64 (영주동)</p>
+<p class="desc">중앙선·영동선·경북선이 만나는 역으로 KTX-이음·ITX-마음·무궁화가 섭니다. 평일 하루 52편(KTX 20편), 토·일 54편. 첫차 05:50 무궁화 1792 김천행, 막차 23:37 KTX-이음 719 안동행. KTX-이음 청량리·서울 방면 06:16 서울 · 08:10 서울 · 10:17 청량리 · 11:22 서울 · 12:17 서울 · 14:19 청량리 · 15:35 서울 · 16:59 서울 · 18:30 청량리 · (주말 19:33 청량리) · 21:22 청량리, 안동·부전 방면 07:19 부전 · 08:16 부전 · 10:57 부전 · 13:11 부전 · 14:57 부전 · (주말 15:31 부전) · 15:57 부전 · 16:21 부전 · 18:22 부전 · 20:41 부전 · 23:37 안동. 청량리까지 KTX 최단 1시간 36분(23,300원), 서울역 2시간 6분, 동대구까지 무궁화 1시간 45분(10,000원), 부전까지 KTX 2시간 3분(32,100원). 경북선(김천 방면) 5편, 영동선(동해·분천·태백 방면) 4편이 하루로 다닙니다. (2026-11-01 코레일 시간표 기준 · 공휴일·명절에는 운행이 달라질 수 있습니다)</p>
+</li>
+<li>
+<p class="nm">풍기역</p>
+<p class="meta">중앙선 (KTX-이음 · ITX-마음 · 무궁화) · 영주시 풍기읍 동성로 27</p>
+<p class="desc">중앙선 풍기역에는 하루 11편(KTX-이음·ITX-마음·무궁화)이 서고, 영주역까지 7분(2,600원)입니다. 첫차 05:57 무궁화 1662 청량리행, 막차 19:33 KTX-이음 782 청량리행(주말). 단양 15분, 제천 25분, 청량리 KTX 약 1시간 40분 거리로 풍기온천·부석사·소백산 들머리로 쓰입니다.</p>
+</li>
+<li>
+<p class="nm">문수역·평은역</p>
+<p class="meta">경북선 (무궁화) · 영주시 문수면 · 평은면</p>
+<p class="desc">경북선(영주~김천) 무궁화가 하루 4~5편 서는 작은 역입니다. 김천 방면 첫차는 영주역 05:50 무궁화 1792이며, 예천·점촌·상주·김천 방향으로 다닐 때 이용합니다. 역무원이 없는 간이역이라 승차권은 코레일톡에서 미리 사는 편이 좋습니다.</p>
+</li>
+</ul>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/yeongju/">🏠 영주 생활정보</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/yeongju/guide/dong/">🏘️ 동·읍·면별 17곳</a></li>
+</ul>
+<p class="fine">영주 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
